@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:30:03.302181+00:00",
+  "updated": "2026-12-08T13:10:25.494653+00:00",
   "scholars": {
     "abhishek-chatterjee": {
       "papers": [
@@ -129,13 +129,13 @@
             "checkedAt": "2026-10-27T14:31:34.388959+00:00"
           },
           "fallbackFigure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfjtM7O1JGvoi4Keq7s-KWhoUrL13PK0IjJL1VXj7_8WjxnFpjwiTXpUfyjrMDD8ZUI0HoaCGvjg2VXMjZ-DY_mq43wZ8xxR0e5pAJf2BxISwvvHk0nrjeGv-iQDGct67vkwy5lZj5sM2_4MWKZGVNQhpr2J8nTnGdi3u2fbQ58WZgvRb5aeFhxdRF6IW34pEKUBft4QNNbXj6SgA0xbUfzjQUm5MjnLYAvSAnwqcs=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQexypvCdSpcEgWrzls4w9-7hKnse1hM1HSNa2n58gh8JxEHX0INJCQgYMaBYkqglWdU28TSWJw3j-SS3F5NqNDVKj4HVb3KJqBd5TJtHneu-ED5neYQmRWcwX_3xK5LKlylbazWnqK-AfiQY2TwlBCIKDG1EJyt8VrDzhDcWZbDddzjrqboCqMA8UPL7zDN_OG_aRrOhudfyy-r5Fko5vFThdxGGOnaJ5ySwujSDXo=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -369,15 +369,15 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-09-24",
-          "printPublicationDate": "2026-09",
+          "printPublicationDate": "2026-12",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfCNAg-lppC6yxTFpm6Y-1yfF_sqZ8fXKVJqc0gn7YWE5HwPv49mEBoNNVVX1lRqu_ITI6qARu2e7ZAG27xN3tHNrU1mQgDfJcLcXquqTBz8fJKJv9WlIqjUIIPJ9p4pK6O1hSUB4Kjxsp4jQM3Q70k0M5TJifMOBLCr2xdKq5fpS1nHhIzcHD6l15pnntBD6M7z0-yqjLaMJb2anXu7jNFZkzdy-T3q8i6ThN36vg=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcxf2-gAhegISbijBYdeNboNeiUUc8jPF0Pfmm_rnU74KKilJgycBqjROz8IcLJl6ZxOpwbkVPpIaZvvsnmbz4hI8ZyUhGQBfqYs3BKH7PCS1Y4l7IGL1mUOorsFjpQIi2H799jPJP0xMMPjU4fZ1_ACnKvmLrmNMvayATFg8Ck5n3OYrOYcbu1sT37XzjTloK4TBfhbRgUGGcCa-FYyi-Q63pYLiBmrPPKH69ojs4=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -511,13 +511,13 @@
           "onlinePublicationDate": "2026-04-14",
           "printPublicationDate": "2026-04",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfe753O2H-Cv1ytKYjAsZi2z8ai3RfYXAvl_L7NYWHW1qmFt4wbnx6PWTP9sPQzhn9bh1KMX4KFkuGGvEM0VwWVEcYd_HBg5KcsVJWWtHQ2sSHxzHrTEyGAVHMgxIL3RCNCzQfX0BrOW6lo626IGT7d9EaD5NpI2QUxE2Emiv8rKTFHCkRLD2xU_Ac20kTXokgisln6ZsFivtve7Awsr7YyuOW-T_Qkw_g1iL5vO1Y=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdPdsw54H4Yc0NSbUL32fPfcDXeyzSQblZBxG6pg_UcoEJW9EbVcW8QE0afrTDsEzdYrL5UarYvapzrBJBp-Dj9pKl6rs9dnOfda6b623hbG3B1HHc0x6pZm60Ekckddp78M6r75c6fMuYS5rMibcmmkIWHmmPd1Uc_fZIVbKojQQ5t2NtoqErgIgFJUe64uHT-qR5LnXHP7zCYb7jPK3ficYL0qg8aG0jVY3JHI9o=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -711,13 +711,13 @@
           "onlinePublicationDate": "2026-02-27",
           "printPublicationDate": "2026-03",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcmpxQRolYoG76mwHr1KxuzdAvfLdZ0N2wpeNaXYgDwEEbjJGhhtvXEEPBCxsaoX5rjj-Y-PCcR0NG2GFIw1k8fb7Cjrgdcoo-tlSKMMGW45PPJQcflkU-GObFUrM4ialgbPFVrTB2aF9i01JmuGcx5nlkLneRndjRZgai__tkxVXcQo4ZDqvHWPdtfebabiQpX_-mW20LLtMMiQeeQbVqTYxmprZdccRAHRF03F6c=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdQqYpJZqLBKSb3JyO2H-_bFO0dmssvmzjb68eDNkeExjpknklubvSgxo_TndYXxlT2H2VX5XUwjJnKPZrTdTINexSMZzPsDRaY2le9Yd77jC-5KoFaoRQJWZAMAV_WGCq5N9T5Cc4WCOW_gv0FE0ZIT8aq6pU3EPv8ByUJLBr3n8RF0aVBoPtwGmseeOMW7KqYbw7FWTffF7T9Jkzu0yM5WLOZGZYVuVxbemUX1Tw=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -1053,13 +1053,13 @@
           "onlinePublicationDate": "2025-11-14",
           "printPublicationDate": "2025-11",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfdAFE49YTa3eititDIfoNL6M-c85x9FI1mN5qMhqEDNZJPtHnKgEtJdHo4C-eo_O-irET6FcaGZrbvrnzDNz_oE4BonEJOVzKvKOJFEoUo0Inuj7vxwKaJGIO-qO8s_89QHsgM9vQNgONVUly8GPWHgYn5kywqgOiktT7iZNT70Cb_GBZ9gNlAThjzQQK8iWVy2gt0RyIEqZU1d70m3gCTRDAPoUdi6Pj2JkQ_=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQetW1AkfLxaKgubJRrCSjTossGdrJFGZXLyhcNRdUhcLonmV1C7_Vufus5_lMKgsksy4qcpRdVkSMk4ShEZXZExl6zdpB-fuMBfC0VUguwbE938sQo3G5yHSDV371GAkc7nob0pCMS4U5sUEyscvzSale_XJeP0tJKUdLt_p2sa-CKiO_Jg1Ab-bBiNoYVsFMhFfVG6jzsvrAlBaFvpXEOhDCEPXqKAhMeH7Mli=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -1859,13 +1859,13 @@
           "onlinePublicationDate": "2025-02-12",
           "printPublicationDate": "2025-02",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQewZteEakZNKYUQshfB1ZApfTw019TgxCuGN0lVkJ58kQn7Da02lsNai1m_aJlqwEool_Rt5bqiiRAWZ1nmf0XIWqmPZ87NPNQl2kU8oc9haX9WvZMuoXTIP7ctw7u5rEq6Zx36yWGVSzHTRThrQ06ldtByaXVtJ6KJuVztd3hjlPhSqmPtehCbbouPmf3b2SRXiKiK6bdFMTBZunAjtJ4JnJm0CVaeC9Nr2HUqCX8=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcR9GfYS8gq763mDy2Bp4iah2fg5hJ4qKGeeG5QolapCc9oRZ5otRQUsWkIYoPt1nBCqMl_DpzRWTA6ufwSmrBYvzmhxevk2AqzpB9ggLOHtyXtE555ligAm-TWaCcvQICMhd07jALhJQ5TuKX61vkmedbDvTWRtp2_0OrCE3e8aUqE8nnN18E9uuzAWznsfs9GTxkkQvVywFRxamq38xiHKo8zh9MxGBeja3_oqlA=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -2242,13 +2242,13 @@
           "onlinePublicationDate": "2024-06-24",
           "printPublicationDate": "2024-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdmGXyLyFjlGbk4avtTpDbcawwDIjfOhuqAWxxSl7JbUaXIEqzcYW3J29T9oz47_p35H6kaRZem9x2JanhCUviRK71MI3Tlts5HAiVABqfVZXra4bOXAqU_YZaLeWTw0XRHEdYRpPp_W0ssk_66rFC-B2ehs0Ki3xdgtbAAwFMTeAK2FfXz0tD-JJrlo232iZFtx3mcBlLHk541AGhjwlaafvN5H_BrDu-Hp6fSJHM=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdkBm_3IQWXMjKNFgLpLGwjVQjH86_Z6EjS9Jh3oH9l33qD4DuDO2lPY1SrIbGUmDjQJ6KOP6f6hPe9G57NhrTiT14KreoVbTtuDycy5u1KS-sfcNuLL4I_e_OjBlNtxNs856QuQPDboCfv3zyp7n4-yRMXmujYizCUVooVSE-KLETzM4HPSFfB3kblGiCsQwCCmI5C4l6nJjGNExp3gaQweQ8ffdD_I4y37CDkIP0=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -2733,13 +2733,13 @@
           "onlinePublicationDate": "2024-03-28",
           "printPublicationDate": "2024-04",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeDb_XGY-zDiF3aDimNCZ4Ckfw8-187I3KTWwAv88JudYJANy77QkI6yAXdWCP0v8i5PA3oRvAKsZ2TpwDCR4-fDUiG86ma-9jtdqJ2TGTy18JrJ08Ewk6x0aW_iZfX3Mgp0f7zSG7ZFJ7_VL_zb0v7m2-wrbtC5IunU_wLa7Ldq5D8YnEaN9Nnk-8peBJUxr0cuh3N8vhfmiLxywx3UNaJHkrDaMstO0OWVLrVHho=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQc6RtG1_wPPjMycIVoaf94aJvPPwKiQVLho-8CsF35Tz88dTsuGBHnBkrdmQDuh3YXS2XiCigIjS4ScJGvzfUqWgp9RRuqGgPxxdsYh337FK-vtEYV1ymdhhYZrj37csoBAK00CH48phfD0oQ50-ji72-cSrRAL2Q_BLnNrCpiqKf4BLSDuMt7agRE_q6Cef3Yy55kj_8WIEBXw-HRAVJZGlOnyc3vp3FR2NhjONJQ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -2937,13 +2937,13 @@
           "onlinePublicationDate": "2024-01-26",
           "printPublicationDate": "2024-02",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQf7380aj22cAvImns8BEVR-qB7I39AEArtmsBysm9jSk-U5NNHyrtfRng5isvPCOc0r89B7HhNucZR3ED_vsYeWt5sfFVG7Vh-zgTXAEmXJ4rg6qphbhpD1zm2GX22MUHBOe64IjnaFAVuvm-M11mzsR-pRpdlrPxLSWCD9lUTkNG0vqqamlC1n04LlWmV3NXQvikiPUSdCCotqPw6kIchknjc_Ev-i-a5Z7CBS=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcYs5wA-vy6gYMIuVpJhhonJL8S42_9QUt31W2tQ4a_cowcCcrrdrbjpCvx15uzpsoZ4EZVqE2WYxELr2wlly9VWSEwCeUUm2U199rJHngI4SpUNkEjzpzIalKLCz3ssKdbhIe0qOA2JA-B8XVtuJtkjY0UIuL8wIIeC6UqcQEmTXnoPwuLw6vhlJIWNN--eKFM48hX7B2uTwGNX0ASstvAsO3TwQqSbfAUu0L6=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -3104,13 +3104,13 @@
           "onlinePublicationDate": "2023-12-16",
           "printPublicationDate": "2024-01",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcSwU16c6DB-nICBB3qx4eWYANQVa_tD9L85LWI3AE6gfshcDHmsI0vaUrJGzllJc7--MjmgCopEawd8EHSV30MI4z4BFh6nQPPUoTjAE0a94vF4okCmUvvbbG7bKStSywghyze6ywa15dqCvNJ2btfAbuId4I_fVSBJr3HtTLDckT_Bh1CTE2db-t3Wu-l-UmZq974pjiyvRCVCUJZ24PqXhZLTZ7IlcjhRnG9cts=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfCkz3BvB8L6ZyxbYH6Ac_lix2qfpNtOjKYhOVu8NFOvcNHi4ORN9GZ6IUAIvrPTROgdUuc-4RROG1vyF1_W-RsC0Uh3VKmHDy9GbmWGsS3DY3BkzQIKX0HRRiOjFqBY27LGYslwVAAwa6Rlz-9UHeTCtvG5ZLo4cxfiStMtnqMlFV3bb2n0vFjq5-JuSIyKXcp-p95l8GBXcsuNUwOv5yXQCuPYJYXC5_Bt-HqOyM=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -3797,13 +3797,13 @@
           "onlinePublicationDate": "2023-08-30",
           "printPublicationDate": "2023-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfIhm3jRvGs9QKmfdP0VMfzkfXIJaAajibkR6085qNCi1ujLMkvmyziXNqyvQyyCVD1ARmfeaoIdRj9Qt63rwLs2_IBQb6QW9kL7B2u75L1kc7W4EL0537nfeqg3_29Fj-QexBm9vs_bywFoZR1Knu0n5FDm_paIj5abuOMRv3XDeN1NLUOJtdmrAb7eAwMFp2yy0vy19dT-JylmXi5Cqh0DEK_7pydQamCv4gaodE=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfAFYJf3Ci8UKnJ6HPlZtF9XEYP58SW6EWIUD5bwCr4t6vKkcKyVmqwnJy9U-Rtg9eMaMtGg-MdGo7r9PdtJxPDUwyLtBlahQ2coufd2l0RS0K9o89PDIg4QfTCdxfiBF7TZL6wA6YjpyGgGw-EE1Q_DjdJd3ls5nd37U8QDfx-LaQn9LvqYjuk-OpO6BMOkJWrkOmvUda7g1noGe1MbBz-p3PbGeo7VxA4Vky1f88=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -4011,13 +4011,13 @@
           "onlinePublicationDate": "2023-06-21",
           "printPublicationDate": "2023-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcoCdfMYw9v1FiKDGpEAHOz0v_96CNfYZgQl4JKmW7RgAmCE1FUNSDn6-fzJqwKPhMsn3hh2A6kgO1-Qx4R8wTnqZCULk7z3sMAGb9nJjreSvuJxz9-dGdwl1-kTWNZNic782cKZ4SObaOENm65fRxGhaYOhqvRS761qNbLjnAU6NDU-V30P8u1OyMsbUCBl7s_Ph1ou7UAYxYpeZrx20irTf8B8neQFAqsw-IQ5vc=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdOrqlYKtaw3ovBFSmX4PktCecjbHTMKA85p4Tc6XxMlQNULRZ99zUqfEZ2mzqftEK6nS-eNoezVrWDVRQDKVwibOEuvEtG2DnGGZcd9-MKvkKBB52X81_MzGlLv0kSHDIuusWV4kRXnRt58rPD9H5O52vEXsDqlavhwHB-mg4xJ6xxetB1b3qoLs4mYi3sYvjJzOMDii6USm_pB8L4A5clB6GNxEXa_i-ecxNhBQc=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -4438,13 +4438,13 @@
           "onlinePublicationDate": "2023-05-23",
           "printPublicationDate": "2023-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfJ9TQyxezXXELMC9_OEPP5aYW8m0pjKb1GUmi8U4254BDwQZCAdSD1J7NPE7jWsnNLvcK4tvrBUdqC0pRkfm6C8kwUJzNgTeCABRJIToD_98Dt_NYkBx68WhnoRCI-evGg7j6FbleBTxqYNbIK_ZLgntDMEt3AAyMf41OisutS3s02I7PpcnQmQoQRtQ7WRizibS1pviwdnWp7434jNWIaQVsAzZUEUZ4Nwoo1rdk=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQepe4Hs2cEeUk96ZDG9MEoPt_m-WGI7odWX-CbbqBiVEKyEQPlzncbNMTQ2cJig86BRvRDbZO2Jl8dsV3N-G0oHlGmp26A9TGQZ0eVxJLqLKSpj3UuE0Le2D3gRU49fwQsiD81hbE3VWFlmtHBdEzZm1zzr2R7O3GTyjpw7z3ixJeTnMs7SGYKe8X3i1O5RazTG5SwCVdjcFRGo4S4ONpp2II0LdOyKNHtL0v7pCS0=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -4605,13 +4605,13 @@
           "onlinePublicationDate": "2023-04-12",
           "printPublicationDate": "2023-05",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdKPqtbLySFwKfcFt6V649kUIN_Mrpxn92hbgD14e2va76E8KK1Vza2nWQhxRLPb8SXcBNQE7O7wPTB4fL4sDpsAn8YLTEkgXtij7u_7hJdq0KmMQZIaXTVPbptxKkNu_guiKIu1hVC-eP_SPVU2FJT22ce3p-NEr9vYsPAfWu7TpJhsDo0duUN97vAHQWgAz2l1afeukVQQgsJndJTXcHjz89NHZb9Kd1MYN9hjzU=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcHs9FgNsbhuKAocVRJlFj-TlwHZ_ydDoU2UE3So791nXwEENO2hE8FD_56wZJIhMLGYUa-HPIo_lMF934ljf7Y0a9ydybkj4IbNj8EHoCVLUb-W7yErQFUfbDR1DNl9j7py6x_WNXQxIkRsV_L6-AqqSfikTE7UhAGxMf9TyFLRYB9Ke2zQK54yGWS6d_MJJj04wLDhHCIxt9OFWF02bS2LPFLakNSzzGtGJ5AIOo=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -5200,13 +5200,13 @@
           "onlinePublicationDate": "2022-06-06",
           "printPublicationDate": "2022-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQck3mEtngSWxXoYBFI8YqcSrckDbB9J5kFGst0BAEnOKYDBE_39yBQ5hKNVInoytmM8C6uJ4dRawXESdm6kvywWuXcG8gdp7A7G9R8r_GE3R7gzmHUZNB8stjF3wBwmN839znRZ96U9PrOGa7oZ4O6NU0p_mPe2nZF2lkhA9PgNBnD3APBYpz9yTK8-A0-YuuxkewAWKSJ7xS4bDQhiYKWN8jkAdSUM1TSbuiMHryA=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQczz34TFXUH4sgE4ORKqWzcE2SFbmwWJViYz_m4IwolukmnY6Kf8kK9mYN0dIxSLr7wEKgt45OzNrTttyQdCi540laGW_Je7AJJsyEDC2bzaREgJlqbxaPLNO3vRIayNaHpSU7oELErkORDpcPBUlwjSoBnDtuVj-9a_kYcIr5c4oIqcL-WsELl-g-V-rCX8reEeKOOpNEEaUJXn8-c3F8aRYCRqB9JqdCT9CZ95Hs=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -5823,13 +5823,13 @@
           "onlinePublicationDate": "2021-08-31",
           "printPublicationDate": "2021-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdlgdZvrH8-CfbwQ4Fm3nT6XE8vLz0e_sqTZ-lMYJJFYPI5A8ZnLvYIciaJ_d6bwHnlAtggqGpHoA0ayYZBmP8itS9RlxZljQXIknadp9YCRWRJNytex0J8dqGp1ZSB2BZq2dif2fT2mhOjDP9uDguKViNvq4DqtU8c9W00puqXty0Z_7rIfOjPg881o4lM5ovbzytERlMkSzqACM1SBAXF63Fm8XrnToM1HLv7Fyk=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdZyIT57iLJq0p0DyP9PX5dmb9izj1bqzgiHcRYh5Zx8VcgnsX03NpRy5LL1YJfE_SPafPSNOx-lea1nMdpm8HbfhdOCTOmovsyngiiypegUHcfTHFkWEtcIhwf_eURFGwPWGJn-GZE1anFDutLARndL0MZM3fbFgN4JOGadPnzwGAoe9gNmtcHrunrQ80kHJ7dGV-ko4KDI0X6U2V2XGBy88B3KWJKvnWka4sv-jI=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -5939,13 +5939,13 @@
           "onlinePublicationDate": "2021-04-19",
           "printPublicationDate": "2021-05",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQd31YCnoNKLdmlNsIwIVqIFae-XW_o_N5HRYSg4qiO3Yxgjc4g8Za1CITSQqQ-YbGgGNLQTyTLoHVMxzWDRYaEc_oSdTLit8Ma6g6kVeimscuT3m1IwYV-GDvg4crg0xeuNR4fn81zlg3YjW0PWzTnYdgdhagGv4bVfzFYr2rz74enOz_3qVcKmvrVYV_KhOtnTgZFs4KyY1ztamOywt1rvd8t2wxreiQmQfNdEqh8=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQct1vHT2txUHloiGr-ZmPcuKUEqKeAFzpBXYQLAY5lWuiJYWQAJ4IJIZl7fcar41F_0UBVp0xtVqEEbDlxZWx96NQJALcD2o6m7JKaOWz_rUq0zkT6SF4IhLKbU7kg-FutgZRzr-T2fnHvJrl-HbUz9Wkjb33mt5lsREqqVKZq3xG8mM5WX5V1Jud_gGBoqwoHp5VwCFA71fA73i12v1nyq-Jd03hi6diZOinSlIsU=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -6080,13 +6080,13 @@
           "onlinePublicationDate": "2021-02-09",
           "printPublicationDate": "2021-02",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcW0AMpBOP8WaEtVv0npg2T9uaE26ptfeGiSEuj7ZkcAFdBv3uxO1JO_Iyj21yJEXtN-Lxaz-JD3FLiyfIydVso-mXUs8Ao20YKmsnvVa0EXKrev22BMm1vWGTXdwAHOb2uGIdMmxHbBI--8xmtB4wkP1VBSxA36tEORYKXYFgSFvCpvhONrFxkrwrHVzOByS0Mc8ASR5QWk8vB6WO62WOeCccBLbP9CRMyJL871q0=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcHNW7LpzVq4De31JTm8HxlcQs_uDgo_lewKP5_6cplyp_ex5N7fnd6mXlMhILWg3HrvrjxRPU-k9elfBIEkpzHYIaFZVoHhxCvUGp4b5bHyEK37q4FXNiZb6lEJRc2hQwJcf0areqrFv7HGAFzijE6efxV743wW6O5NnDcob4H_XXOFfChT3E3-Kwg7RwTJDwwuXSp8oid5Cn52WyCPxKj5LKn395mYFmKV0MntfE=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -6208,13 +6208,13 @@
           "onlinePublicationDate": "2021-01-04",
           "printPublicationDate": "2021-01",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcFLqrRCHoQuSf_EGtDDW4eSNwqvW9IJOaJSWwLz9kqMG1m1upuTIi1FW6ombiSRSod7ImQlpeHbM0XQSx3Go2UjBBQ7061h1jlpo_cD0tG6i9y5P9TBHT_zbNxDMAbZjQYOO1UwFTl_DITFvBEV8XT_FJb9uPoGeOfg5Liu2DexykMSMAyJwT0B8lUuAe23pucIo2uTRVOpmVbxvpRVhnztrljoWhg___Im6KgW98=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfwZO0IvgKyunDnqy24gnvjCLBstjvUegu0CElsXMX36J3NE9OKHd2nmJPo2-kAA9Sg5bUyV0G7na3xNl58jZ_EOULYv6Oh8e2Hy5tpr66urI-fjuDAhekABz5Q3sAkAlsCMwPPMpurfR7QHwCBovWXuY4mAP9esUy4VaW2KNlzL4SiVjV7j-xYHLmrSK0vq6wK8bflYvNR_er5c5qQCIj1hXyirRi9vPIewaPueV0=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -6784,13 +6784,13 @@
           "onlinePublicationDate": "2020-03-16",
           "printPublicationDate": "2020-04",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe__HFx8LlGNhYQ5TVxvSWyYzzAMB-MVWl8DFVaCznJJFdCNT5ZYXVU1nYqV5mJhdy3lve6YNRKdk8CLv7If2jdNjaQhiaTP2GEzMx8oBZDilZ7VAfabjxAOZB8L5yeqCWsmuWCmHLvFGKxulDk8aeHwzopCGEi9Hr3js52-CWyfLQLch39U1vhGIWN-frMGtnwY5Y2p3W1Q4cSWMYIz00O52NmhYhqocCT3CHWKjM=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdMNUfhFZjsU27ZpbFfR3_pGd3fS_jwPuFH7fLbUmk2sPPZaWH6jQt9sEYU_x9VXV4WtcIRdvKmmPA8KU2NvKLO3jMfz-wYChlOKxKl_7aPafslgxA5weyyoWWIqaTB-_OlWLe_hpBDan5sS_FVz1I24ZFmA8dzxNrTzjJdUpCJO-Pvjf_0s87-buPK44W4A8u_br-N0rDXG5lBn72pGXG3wbrR0pb46uB6lY3xLSU=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -6874,13 +6874,13 @@
           "onlinePublicationDate": "2019-05-03",
           "printPublicationDate": "2019-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfoWkuSrnhilrHY_0YhpMsOtJMMMIx_HJZlPHrGd7v0pYONI_Xkt3XUT2_OfcAtBfuz1iEJgAPM4NW8wQNI18tWNNjaXpEj3qKzbutZPgFn9wn7vrZgWuSgZlvOVzODj5bDtNAxgi8Rb5Yq3_ihTDFRGRbt3-ZVt-htflIMaVWA7cZ3QIDnHev4ru-lys7jEVTf9R3_fR9GChYxd0_tvAQvgOqJuKUTZilUa--XtRM=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQc566iZkN2x58_s-Ish38VgRyJRPMoUf72P9_VT8qsfqAjCdJW7GAktq_9D-c7zwvtz_jUphEWsDqqNa1ZQ6V-hRwxiNBLOvPxXLTMj4rv7-xqXYv-uLOClBc5dPcr1q8TqdkrykK0sM-qTRgJ9jIiZHPR-9qI90AX1MyTtfS73Ajj0_fHIfWbBMki_Y5QkN_Y_frnBWjUaxewek1tDAghT5g0OkWdVlGKkRRgLPm0=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -7116,13 +7116,13 @@
           "onlinePublicationDate": "2019-04-08",
           "printPublicationDate": "2019-04",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe7Od_1us1mmuUWkyEHcX5VDJSc7f60dNh1Yw08izDjmBjVtPDLPtZFymKacaxc2qmvKP539llJJd0UVVz66Tnvi9mq3DcjBdKuU4QtPDg7quoN6FRYp3a8R0LPVsx2q9du91cWuW6F8swNJ05Q2AeHZx-A6A97ezTIq1guF2eH8YvY2L_oUnuoKmMofHpi5lLO4SPbzroBaZhiupeK_v2vVvg32h5ZSw8pcWZamq8=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdYddm9DCvx5HKKe3udBs7qtDlU4-7wTIpE4Fa_6uA9-6DJEqFzr1bu8kezbMN2gy1qCJlErv6jZ71O4YVkjm5NIcaJSW3ackGz4n0D89bAj0ORdxlygXxgkFOJrD-q49pqFAD2QkipcO2vOyYCF--IZ-bsz6GJvQwsie8Up3odeDpdhERpVB3O08Km6xFp1h33V8VEL06PTupulohIlBNN5aO0ZccVgnnhOaB7zDY=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -7421,13 +7421,13 @@
           "onlinePublicationDate": "2018-06-01",
           "printPublicationDate": "2018-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdJ1y1Mt51qqmov0k5KDTJ_7rEmcFpXibBP9PkgXvAXy_r-sDfhV47qEqxGxI5vYdvvBfpaY57u9ekGGF8wJEFh9cCzVgkaVJj9wPIq7-tvXo_jvtaGy7WkBEazkyOiT1pkr3srncM4z_au7GmE4lLy-bVyFFO1VZijA3Qlall1Gh2Z3jsBrNhRrdR59xrAkcEsHnhTxw=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdQnwhSSnsk_vLb-jboOtvEMZo9ftiGZHV0w3SOE97NN8wxk505kwIXM0Nml-qHEaUOvH-BWYZbHYfB5j22TF7J6yVptzhO-ASsVoLNevE0iEpscdLVqgnsHvWWLYc-Z8UYZ5yEpozG5s6DaSYyfbZ6qUtgajtalvXZbWi4D3goDHwY9WWQ-ElRuZxN1XRc-DjkybHLlA=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -7515,13 +7515,13 @@
           "onlinePublicationDate": "2018-03-27",
           "printPublicationDate": "2018-05",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcwZGs2m6VhDvA6JCs-YvuINR_hNtPwADMDzwznlczkV6Y4ymcOBuSPx6h4SXQr9JwGr9KtBG6_nJdzI1zohNzAzU3-e1DHTA0SW1I3yvBTOJQsOGeh_n9moUFAD7RWYlKCbq7RJ0uV3Ga9QZ1PT2Zk3e-8nU66uGbg9uGcQHT3xfUL8vcTitEf0zkFaL_vftpHbHw72EbD=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeLkYGwgu6xRXQNIGFuHqWh93S5WXD_g8209C1-fecek6ldNV5Yi4cuJWgiSN9pZztr_WrN1JQviEOrDddc7GPTAfLWT6Kj6TiYF6sZaVO5hZv2tUf9GcloWbo2--pPnH6FDzfWsEW4kWdbzoiAJt01Kwhp5xaw6GMGg01_zJ6fYAB3N-t-Wo7aT3VYO1QoK0mHTpULK3W5=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -7592,13 +7592,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2018",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe4JGMXLyoLzhLbr0Jt25tfJJs8fyFSeez4_iiD4pibpoA1tb8tXd6SfsWO25DHBcMvyXZLAfz8Vn9ud-i5BE8ZBye0kTnQjtLT62hqKDsEZ7RxHphBTnKLnzc1EWzZV124ylf_q1KSLKDAHMALUI3crlCbzcgz3JX5RM8XUGRm6tNjq6yFwsKOzB4cfbqWntITlpi8Y-XO=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeV620x-zj71rhC9JH-slExkXl6DRr5sFiCx2uZkReNsVvbHcRFgLeWSWPxG7rsZG48p5FLUTHzB0TCY5K_wnIqvGU0ltUH81HWeUyjWS13kHQKrNXol0p9SMCeXW3rovTQIXW7qVnSOoiWhCHEQJFEJSnHM74xZb9VMqWxnY67tnntb6EL2dbrkzSyP-NcAKRpjvrPax6x=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -7712,13 +7712,13 @@
           "onlinePublicationDate": "2017-11-15",
           "printPublicationDate": "2018-01",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdlVbVU1xzasrYQkR5N85m7yoSADjkkKwDQtrjAaa-mzhpFBlAfAjvuVzkviNBP6dR3OCNTkfJ2glHZCJkpYs7LinNLhkw9l4l8Fu6LsHsO8wD1ruRgonKmQchDQg-3n7txqyj8TBSt3pRI0dFtbtQaaXx7gEpX-f0q-bTZDugx3Yaq-uy86GioFS89WEPR4yqj8H4nDY0g=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeh8foQrLKaoGn-8U3X8_3gy5UxBnmQC1T1hQYMA6zlGSHN8cNe1nFj7RJ-jLL6Rz7DLqCEabzAvDfXgckyG8spxQppn1N8alTUYJdVDNlAihn4fi8gARzRJ5VA-ds5G3wb4Uw6PQvCU0FHHk-mnAYjnC6s3yZ2KJlPn58o7p8vi9WaBfiaag8ABocWjif5Kzz4Ln9WCXZp=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -8440,13 +8440,13 @@
           "onlinePublicationDate": "2016-08-09",
           "printPublicationDate": "2017-01",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeYl1RqrjlKdS7f1J6aHc2gtagV0vHzVx5zUR4_HxeY9d43CJgK6eKvqzurwyxapgA0cnnmz5mWz0pTB9kP14xeMinkwImQcdlTyHPhNsde8KJMOj4Z95xQqJlptcjtKtAxDUhkd0ORF0PKcVpEwZNL6k0cIYqYXD0s3zMkdUKI8m0WQXSGqZbSangIhd_t409e6RVmvPSa=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeCqIu9NdJFUq6CNUSwLk0rstH8inpwN_qfMMBRq42SOn7PYHBa-1_wKrHCsEPh4qhtuALNo06czGV56uCSnoRFtuBJBBWGYsLb48j8B7g5PDut7yk3PwSf-P4k7-qtxhWbPPe_5zRkV3Btu_SMey-PHAoD8-Yrvx0CcnkvJRCAfBIjM5jk3m-frJUnwVNLrxzWEBjcuPBF=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -10369,7 +10369,7 @@
           "datePrecision": "day",
           "dateSource": "online",
           "onlinePublicationDate": "2026-09-25",
-          "printPublicationDate": "",
+          "printPublicationDate": "2026-12-07",
           "publisherImageStatus": "host_deferred"
         }
       ],
@@ -10387,9 +10387,9 @@
       "query": "AUTHORID:\"0000-0002-6231-5302\"",
       "orcid": "0000-0002-6231-5302",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 2,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 40
     },
     "ahmed-badran": {
@@ -11873,9 +11873,9 @@
       "query": "AUTHORID:\"0000-0002-8105-1883\"",
       "orcid": "0000-0002-8105-1883",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 5
     },
     "bryan-dickinson": {
@@ -21121,9 +21121,9 @@
       "query": "AUTHORID:\"0000-0002-9616-1911\"",
       "orcid": "0000-0002-9616-1911",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 3,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 24
     },
     "chang-liu": {
@@ -27644,9 +27644,9 @@
       "query": "AUTHORID:\"0000-0002-3290-2880\"",
       "orcid": "0000-0002-3290-2880",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 14
     },
     "gerard-roelfes": {
@@ -27780,13 +27780,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2026-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcJGiDNyKCpHfxJUcNxmBSiHjk66c1t91skZVyK3AJYW19FN7VarUYUw4TsLXM5hDlgIWWDTaES7B4_o_k676jaASrEccE-unM9KCeXGid-1yPVZcZtOlBkscwgCvNP32zWml_Tnu14l6aFGdKgBMR-CIRB9jfcelH3nJch7XonpJq-N2TCTrPfZgv08YzabKBFkZhFRDIpkkwoAF4-ExBhIYeHGar-qIp4nxY2=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdHzvpx7-6MT9MADCPeIqnZOU7GGotbhhzdT5Vcdng5c3NBcWyXmeezzRr6w254QCgiRBzDsxMoj52aSTYFZ-DRQ9tkyFCcqlBJlmF_ETGz5iWOBtlfWFJfMVSSMyWiC91GxyETMUlmF8sJfy_tn0a0zTOviJaG_Wcd8IuNmfrgJ1-84OunQMPRTVo8jKvoe52z8l9KVJgnbxE04s-W_Hd_NL1QimbRoiZv3gRi=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -28269,13 +28269,13 @@
           "onlinePublicationDate": "2025-02-25",
           "printPublicationDate": "2025-04",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeVXVw5_6savpL8yIz7ggQbkrTpS0OdSHhiOlfABBySJZ9bLevYk8co6HHOHJDZTRG460mBzlYr3tueHwhsDPP1za-iF15FJTisZBSPp3z2OtBuVckRKqrNMX4mtSA7jAM--NCevVEVO9NdK_q8GkjrkxPyBsYKWmzHhxkYW-9RjVLJFbEBXL7FF6XUqRk1fxCf7g3CmCMRRA7ieu_amNxaS-iiMTLyghBh9vtjFWc=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdY6WXjgWCWIaa7RDJ0nSffkgoT6Fn2X2k3_5FZFW6lj5-SU7TWU-INXAhIQUxYvZxoTHV3hqslQCl-DnrHIJQoiDgBwM75oa2Gq3BB-tzt6ogBj5Zh8Xrf8U_v54qiWzqTUfPpW05oqFy67i0d5YR_342XxV5_PxTHfjPiYTRLD7jFHafh2K2llkjOLYzpMNVPyqwB_bDc9AMXCI35O49ETJdbfX-Yoa2et8ZnfaQ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -28397,13 +28397,13 @@
           "onlinePublicationDate": "2025-01-13",
           "printPublicationDate": "2025-02",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdeyIjjZQn4dL3ZBxnTAsbi_lQQRiDqJ8arVbnw9m86Z-jccod8bInh2IUj-HwnnluyOJ-fUkWCT0Qu9MwiKfC6DL2oEoNgodVVvnrgvvqXqxiJthk_u-WcZ4tuQMgQXSYMriV5WNy9G7Oz2w0aUW8tW4UvcBruR52jn1WPRIUDxjIRgNlhwfrBoTtgy26ZpeHVqPRngsHS9ZwCM_7u9FCnq0NfYmcohIUA9V1F=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcoScmBhdjwKOTFXfFINmUqLUlmkEW0Ns6mWSpS8AQLlH2szvhWW6oMQYKaqnmQ3AcjxKfS1DWbhh-XulScpX_xnyOVO4dBTe0EuS8a70H-izuUKrFYF-MmMNT_dO51fbCnQl1DaX3P4J4e__9yaFT14V81QlhDDo7h1wM41WTaJ6ilswWFzE7lX_VEilCUyx28JCHTA3E9jyG-SClIB8TWerRIN5ZRpxXwVNoZ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -28665,13 +28665,13 @@
           "onlinePublicationDate": "2024-12-03",
           "printPublicationDate": "2024-12",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdqhAG-xbhgbIMOQ_86NJQzCn87iEgv4eQrx8yCwOrUceJMSfnBH-xUZmBhGdDbOrHMbw3km1hQtH9vc0OlhOdnO-_8VWgNui140QfkPL53VmKeEZFHz2xq81VzRK5UUZKfhGkXttjmK0GDDeZ2PAXuen090PYw8vWfDVjlki4acfw81j236089m_YiJCHIR568jlNas5SnZLuiT5Cqr9NSak281sJ5qo0a87qwc7U=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe8aFixADqiZRj-oRS5kdYivTSd3-bCZap8w0vc7HevnjWxXHjjqQXuB7PZe_jLr_09t_bC8RGILDSP72YltuYwHaWBYSzjuC3tbcHrPhWm8h55WfjgsFYCkngYIYxhiVu68A0YKVht1vLRM24ZjcZtsRlpG1c5_nFe9x-Dvan-cB5MKc0oxH-s6J4X51YioUJYgRtWT15CqTKcbGIGwpe8PAlrznj7AGbQ1V4vcoI=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -28801,13 +28801,13 @@
           "onlinePublicationDate": "2024-09-27",
           "printPublicationDate": "2024-10",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeB9yUsYlIluVrdkb5lT7xeGff7k2PlvdX15G3aH1RCj9phX5Rdl_hPK9MC1_0hOPHPnAlhS6VEYec6VWFdPh14bKuSNkwVABdcKp-gCVjZ5DV2z5KE-XJrbG57qpkojqAq83Xp24cLUIowVAK3EdWmw2ao1opQ0OPmmFak1PdT4oUVRaNMlfnv6e4I7-KgWx2tTovEvoUwYEKQljXIhDXYsvogQKg0013idiBQl_Y=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdY7ZeME4_iPf0kH-cHUk0FsBbiWVSyX82Lt2718W_9d0QCdC9h4ITg2-LYeK-MDckVnkACVBvIr1hUmsanJe-R6C-LzPPJKDaa_dLpGz8XCs766BFU-iBdeg1uu3womSRvQKla98T5Aw3NWJkuIbQpD2OrmhiRKFeyW1RWRai_7JcJwabhzw16Pp0YNjNkmDbkB-O3tpfD7fmayopQ9vN5DE_5Ni4PY99IwU1tCgg=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -29627,13 +29627,13 @@
           "onlinePublicationDate": "2024-05-08",
           "printPublicationDate": "2024-05",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcjp5KOP24NXtHM4ZMyqwZdCjJ1hVT5S1ws1m09ZbISrR3Uk9pK6qsWlFQ095y6ftvLzVUPPYBXlTUdtr-NsNTjdSvxYPlmbGRZ3NtgUjtfnvtNfC2azwFRBHEjHrlLZAyX51pTABLKhvxjj8ZwpBGamIhxBumVVVUCFwIGz_aZcCx-5WqFvZ0G8hefLx4tSW7hCCR796s-eVUxGG4MBiGyTpkyX54LCj6f7M6RvBI=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe0crPEtnP7cV2VPk8KoPhU5D-ygPCS7I7BtulUbKDf4TYINYMyJBDxTSzViGsj3w0f5xbPusKeeMg-Oo-hhy-4uE4Xvgcvy37xG2Li6if1Zj3iD3b8nNkxc6zZ5LH6ZpZuhmvbMtydVOPEvytJkrF-hl5zueCI0wuKMtn3sXkQcJFxVfwL124ZU3XpuLm0cMeRh1YdqvRYxHZ6JoHWx6dZ5tS7hoTMzy_sCg9DzT4=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -29725,13 +29725,13 @@
           "onlinePublicationDate": "2024-02-28",
           "printPublicationDate": "2024-04",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcXxidYWxVHT7xfip9OLbJMubIRHjo_m1aJnfySlm4keCrMSM1naWqcyE5qFKPwosFxh4NT_iF6BakJCFnw2xUJiqHTCEvunNsVqrrnkVYyTGhEwOcbrKFbM15kjM2zbcC2DwjF1_L1ufAdiYqQFQSrxXHggWkdU_fEOBESL6nRGupo-uGAEqrTnVRa54eI7Bfm9L-bXhb0DTID_KCBUg4x4rlr_NTC6HqXa0yE1mA=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfIt9fJJKY9GHIz8LvwN-8PfCwLdVF2Sb8DXHcBW5uy_xOlnHIcPKRlp12NSqq52Wml7FsfGluTzGMdTcjoewm6yzEtlTwQogONHHCh7XJnsKKsPtmSohJMSDWPwNt6JoL6f0iJ5Dqxz9mBMFiGDYYeWG6rz7Gx9gsAlfh9tVIMhMIOPxgei9hTuAF2ihURSD2HtvnjzKxu8elWe_YDql5k3SzfJdAdaO7MOj5gl-A=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -30081,13 +30081,13 @@
           "onlinePublicationDate": "2021-07-13",
           "printPublicationDate": "2021-08",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfYDk4Mee8ofynmKrtno1IaJFDONjZwljiaIkdOeCy3dky8ocfTlfyAmdcvUzchkfy8lhk9Qh768OaKjmxuo2ywm71K9zqvB_2zKxc947m7gA40kZzalav1pYkskiwdXLKPcTBRBIU7Gyf7VusNqDDOgAL5NXcC-3oBOhBdj6ROSXa5lfZ9j_LBhNvMvNh9qvN3qkLvQfAdorncPmbu-LNpGixJw6-xgNfVIHwG3aE=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcQDZgjySM9btVcn9Kc-DchQkfzqP_PqWn6YICE0fHDq_5dQwU4jAy4MlOJt7VV0uox2zPgrFROcTYIK2mzNx5fO5TksOaNi-5-v1_cZFGsBVa5TdDoJC9DHSQB1-6s0xW3JfunEzHcOe7r_i2OIEg2iGvIep5YkCOMWApin9zU6G5YQ7XrBUkVftvJM89AwDO7vAy_90A3CPjO1Tk6P9i-KIMiAH-0VUZfc0ObjiQ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -30132,13 +30132,13 @@
           "onlinePublicationDate": "2021-06-23",
           "printPublicationDate": "2021-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcCdmX_yqxTcV6AcWUNnktcoD4p6mOCHywQbKb1OmbTg6HxoeMMgAcF175wc6R5eg42fjIlKPvGeF9F7yB94RKJWHDJRZ75gBIAyTvU1tLVGn_rQPOQ1QTDCBM8hShWflM8JMS2Tv0c68cP8vksYvQUZFgBAmPb_7IYF3GzeNT-ixDnN_x5-ZnwTxkmJdfV9J-nDYt9wZ6syUStwVc2FKv1EAeHFtCVRXNFomLu=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcFqq_bQHyqOQOnCaFEmL6p3Uu_l6elbEIYoqSbhYbbW96SiR93-Ecp3rsu5-7YIQKolUXu81NoQNhVlqhDJYcX31SzVorNMr8VS4qfdxf-oGN1i6Vk_mnNhOOVVFlxklkeHq8ryOw8lxGzCwXJVwUB9UoYqVpMlIPpk7-QD7bBqNfMhmTHMj6IdbOYNTDTnI_Qvl4dBnh_kQA63qt_l3zHJInPQmxOp0gUQ-Eb=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -30226,13 +30226,13 @@
           "onlinePublicationDate": "2021-05-26",
           "printPublicationDate": "2021-06",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe7LPAxIRu8rGvM_FoEmdAyHac9dinysKpAitnf2lYnb57Bwf7eMGLLCETFLKmZHzr8mxD5W6DIXzwaclFiLM42Oe_HFy1kUtzltE919jnzWQ6w0tVGy_PAY61cS0P4AKlhNXHrP_okWZ8CAmiRsM3Hjgn9TEZSkKrHakSSO3nj7BQVqKLiH3R3gP5t1iEkYIBNf7q8XciSH-puGjfEw7ktv5S26xC45P_J_pjOlP0=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQd87oFlvIVT2qxjbbaVhDJwSGx1CgnyYD7VaFs1tC4VGVTl8xW54YJuiooieCn_jknOQH9_zyWDNzC_fD8IoR08WsyS4R6YsRMbmJKNqwtLOn5Z4zkjsQEwPssHXOOQ4-Mp31Yj63DKVmQn9WlQryDhXb79VigjVKeS-po7Zlzdy1qz0RBurJEMi3IpVIboJVACeDfCwHESDDi7G1efRtXT0HdQpztHT4CXPE8LPGc=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -30392,13 +30392,13 @@
           "onlinePublicationDate": "2021-04-29",
           "printPublicationDate": "2021-05",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe0F2DPR8ZNiX85kA-fyK7s7Kp3p5yEj9joyzgi_HuETIr_YOQeBTLLXuAUEjENIPVWn_cUO4DKGhzlLdPXUT5ouUzRRPp7r7F2WW6qMYTf2RSI558cnXql7Aday71cxRHwGtxPtygYA26vdTRdZUgyCAUb82ATWgcxtnMQ0NKbaAzwQdWUHxFA4i9nBLu1gSSo98BoW23gpEB-usDXOW2kYMQT2WrUHvtf2ym_=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeKIqvgZbhOooRxnh4bYCDiWcw8s593ClOyg8h-BKzLFxIPHyb7gOhZi1_dUV3thWkGu71C6Z6jJmlC9uakZ3DulfWEBWURhHWw5rzW11C8ewuEWcQ6JtweEHOa7HU19gn_DsdC34SQL0tR0unF8z-dagvrHVPgD18HmJIsF7X8UePfK818vj8uMLnGRKDjp2FXf731JXO5skhMQIg2JjhVlHR5Ctj-OL8nanfZ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -30868,13 +30868,13 @@
           "onlinePublicationDate": "2020-11-24",
           "printPublicationDate": "2020-11",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQc58J-yaJJVRBM39Zjw5GX4dNLZRt5A9S7PSl-Dx-2oC7cL8Y2VB4luWulMqaK2-xvaG2UWt5C5h4u6S493RJt-tK1YNq1NNmBPzaRSosUA4uZ--CF1whAKtekG9FFjaj76q6L2U-OdJvSJezD8B3bxyNG-QhZLh7mCU_5I_fZSk4VFWukVhsAAJdb2zonHeoVAA7cYQGbFARSBqp7F0YTXz2cB3NM8ccOeppru=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe12Pcv2H46KqNG2xlqAo6mwdyOVBsTZAgblGv-ieGudH8jqN48JuREsK6WXPErC3SGdcv8Qlipk6m565O2VGDFf_JDmFb5eheiX9CqL4NHCRw0-pAHeGw4kFmaDTLAKP3Bk1yii7IkfL528YyrIvfVU2vhShoxO4qu7Efew5kdJtzH8_ueZBsNm3auPq8hKyAip7J0FenNc2qFmeb3X4J0xahzFMvf2c3pqnVO=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -31030,13 +31030,13 @@
           "onlinePublicationDate": "2020-09-18",
           "printPublicationDate": "2020-10",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeAu1hc0l1qEl04pD1LaHOwl97ByStGj3zl6RMH_4JuuESMy2DrTiUfJPtu-_i9nu_snw-kfvyNrP9l5DklMkl1fShAjfOtgDFl5a6Ov8cX2KH6IW4E47-JsgDTZ76iixv_EUSrbdDKBWlSsxLw1RPfDfIOFCxKIi8ZxNngoCDblcttfe_wN-8px9SGr5ZWmqnuj4QXm4gMb_OUni999XhUuZ02UB8cZ4xad97JgjI=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfZVGBjUuhoYml02D1Gzf_rZZ_c8JaqwW56acjrGe3hn87qymM9e_qekr6LgRKChEhtL0KberpDvxi0A8Hj09K0QOBwDjjfR83i582aDPB5YEdAnLZTjD6by28HqRWDZn12DtnWibded8xBVaQrdo4kGr1F7xzpcQnsBb2DAA0dCGnhBUfPGbhAbapFZLaXlYuscs4KpmRR-78qWKKumbl-w8kUll4RCAd1CPYuYN4=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -31094,13 +31094,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2020-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfa2TG0TntjYZ65oe_zlkFZ45R8TmArX1ljeneY5cImQ_eKqhraDZzY9QDTUBkPBSMmzJkPBTMbZinh_mwYeoBmr6nQab84viBVVxZQIoJRMLnrqNlXcg9izvwaLAjJyR5XVKfFFsW8WsFwU0wZENbPE34Rv-AergNX_BzcswIEYOMM_7129a_Rl_5Bn7P0AkPPWIj0uDXI69knBIE8stXEOkwJ0QhLpCIBH7ZItN0=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeMjcqfYh49Cbq9BtLtomtXY62ixJDOmKgzqhzlcsH5bMi_bEBAQ0CSWBIfnQQXJIN2mgXiBFh18HSVs_NYj25ATH2dibWmzT_H627tV1gOaCVMUptCknqLLyiNd2E7xY2jpuO-zFxAUfKzud7wqhZGYpjHU5iHmkXCxPsshRy4I1Bf4fqzvA8kr49-RJPUbwTb2IXMzR3oYd1AKviTmUycQkLtp7LXG6r1LHMWmjk=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -31252,13 +31252,13 @@
           "onlinePublicationDate": "2020-07-20",
           "printPublicationDate": "2020-12",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcd2MOWk5rwPsqoUtqQhY7ZdjhHcL9_g8qZr_lVmlAqFho_lcpG9vhFrkqi9eO8zNq2eBER7jik5YueS7fXeYB4ZGFlBb8u_dGiR_6jPBpk-Olc8J9TfRAhdbxuwQD8bSI36QqiNHbOR11cqt0LzHhy9W6dMVOMtmWWbHVa9TNkvbDrjqzv2Nnotj5iDS8vkAXsL4jL5IYv1XXbcv6MPrnZ-s-xovRGUKZmHox-u3A=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQf0eBABo2R9Uhy9-Diksa8gGZ-kv6jGGjMNVNDmQfMt2M-XpYvDXw3dEg0oxA0lMmXJTolOzYEX3EYPfVCC0u8uvKiM0di34OPRcVItDLpWCg_thxEEls7mKQ6daKeKvlR0fP5YACBhRU795rOWNJPU3DyNINahDCXBHEmLKt1LDYDR4prmHwXVwr3Tsi0AVjX2H-R1ltaoQK7nmKPm2oG6R8u-6O9pthYK9yZAodc=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -31448,13 +31448,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2020-06",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfKblMh6QZWCja4mCM-oa4wsF3T-aNiSj_sEnUPhvWK1xGjMDImT9zaVsqMSfM-F50WZYXZTa-WymigwiKU4PjQSG46b3uF2Il5FrVwV9H5NGybdTycYcyMcbnNg1wZHxIVTQbjmcN9bQAEYvV5giliEF8rsrV9aLDtrMOoWKG8q7qurp0rEk-Inx_T1C3xwXmjSBzTANCfXD5Oze37f6bZThEVUYob7NbJK-yU=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQd__MsxV7AeZTnx9OmhyqscybeSCR3l0lfE0ChpAAmjZbZPO1pRS8XpYNqvbS07W7YmEzVUw9692ZV7UNlkMpg20K63C4XhuupqIM6FCZaCDANkywJetA5FSV9mOQoAH29SVCTyWSEGSakSgBRiPylnIgKhV6UhsgkiqPZPyWFgWAPBeNngpUFzLcEMC-vPOD8drw2hTCqAGqWnt8EHGV36YY1kySbWZE7EBCv0=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -31777,13 +31777,13 @@
           "onlinePublicationDate": "2020-01-09",
           "printPublicationDate": "2020-01",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcOYprQsO1_fQ9z_lfNzJJvzsSu-jBPoFSCv6Y_at1X-_cuu2sUVPkVnYscBntTSjCBNL0R0k4GJafejxe0z85bsFF5kCLCK3l4j3Jm1_dkyS62gTNpBc5FYxgRxtTXzJFnmN9ek2R58EkeZL88fInqGGWop992hS9bOQLFeZSxYWfmi0CqYNo_MHATOn6XPzuf922Drnzn9UQn1D4g4Ok16oav1EddwE0Bq_NN=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdcf1S6SdmJbcR53Fc0qMME6tv_SxZCdvJCELZqfpXTWsMVXQajEdEeoB5rtQPrmvcEqPAPeusVv-PhrJgheSWkQutl2al90mxeOmvz7TloTTc0hzrMlOBQ0nBiS0ccvgNH04qYLZzCBDdZ06jQIn6Ik-6R0SpFE63UhlP8qnBT-bBijUM6V3x6mg5zNdUrx22chYk_HDPpl67eaDkkA5M0UNCMTtEcADTUq93r=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32119,13 +32119,13 @@
           "onlinePublicationDate": "2019-02-04",
           "printPublicationDate": "2019-02",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQd9gKyGVkNwQuNcbI2j7FDKQ1rOjp5NTwtCTRNjY-WmpQMHcUxpZlwJWTFWCYFP-h8jizlBujOy9yA1NMJuQmawfgbQygUpOV-03IfweR4_-X1dALUb7rBKsZvDzRT3_AFNqHjDeDVpg8dyZW7LA8MVVxQP8m0R8ns0T3RwnL4_kwx6gu-evOVlhGqLYbbcZ31q_sUIbCd5QI7CvVgKAQ1ej2bBMx-hYe8IIY7kmtw=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcxBMwGmDfpgIVKyaGEw7CbDGHDraBEWfbC4NV1VLkAGiHwmKnEvP6DQmyvLFeWIKLayEDbmIXGmh90EXScU4oTu48i4f3YRMFOy3gmy5k-GI5GirF7UWk6bhggKIUXWt97ZOIrwldGR0MNvn6_ciJAXlpmbJAM4uMT8bVf3RDvO0bX9U7WtRUNhUJaPqg7Eaq2tC9me8XCUn1oUSvsZLwQH34PCHAXBRUWkHbolYM=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32238,13 +32238,13 @@
           "onlinePublicationDate": "2019-01-14",
           "printPublicationDate": "2019-02",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfDx6rJ74fzKP1J_Evd_MK9_WaD1CG2SySsB41XWmRoqff2CBUFb7fSn5EJt8s15y3B7UKlfT8-xAcBEUa3F9ezu4ElkW6ACXHmEXDUqhy1LtEfejixIaOsHJCucjRnW9WOqC4HsUpYf6ubriypkBMoWanNzxbBv8uoI0VxrNF1RifScUTuP5THIRF9KYZbyDFwQT-ZgPwEEoaCPM5KcEd7VW56VUXSV-tJJzohrkE=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfZWbC-WbnWHfIcrRzYRt4Dm4-WaBcDY_6friBGsaB3euVHQmI4r3uergSTUF-y0jiJz5xf6nsgwjb45ZZbIKejDSta1XidSOe-34-dCl_N3NvBgVFc7ORWffmZuPsmNwpanf7HfJ9CUOyNyawP0sACq-NhjUHkUXYQoTRllPjoocKX6SBplnW8-Cu4OerHzWWt4InZa0z3dl__qU0-TStxtki501giUAYmMjq1fZQ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32306,13 +32306,13 @@
           "onlinePublicationDate": "2018-10-30",
           "printPublicationDate": "2019-01",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQflOgv79CILbq22-gDWDTgiVupHN6BpjvS7MfyKRnpdZ-h4mZlIJW7lT0wENvWCb7GY3VuBMI4_IDWTvtRSI0DhYQKMi0XJUS68wZ9nWk2QhEOTJE7Di-1IO1C68C1NnWooDL1SpYwhLd_LRGeKQ1-278QxAekPNGEpqzM5j0LswhydnnlXYHR073So1oF5XL5QjyaIkrkvNIUdp3SlQVZ0gCmke3xWOIzcWE0B=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfAT1bu32BaLqlmvYS-0_n2IvIj2owJ1qMF-6bjVajZX9vnzkaEL8Oqwui0LTO2LiRiC6TnKjrUJzLib4WfOqIp367FVdscFAdK_5b1dCEWeaJVnG_fwl7Y2zpYRFn1iCDmkSuX49FdAA0uO13botzdhfkGoMQb4dFrfMHn3gAafq_LrauO2ScNS7CmwpyQ8LEvvCMAGmnlt4klrlI6wtQxkkxqfE1noUOQWhfN=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32477,13 +32477,13 @@
           "onlinePublicationDate": "2018-07-18",
           "printPublicationDate": "2018-08",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcXBpFx4AUPbNKOasitY4uddmCXz9S3Gg-NyIs_bG96OrN2l4nRrs9p5aifQW_YZLcx_seE6X6umfuAcWbg4-jkjDCzyNrJNPuGHJTA2PAtYXKRaV2LoHIomA8b__Y60GyQ62ByFm7qSniyCtw1xaFSnJt6qY4mkMyv6thnqnIDM6PIRUFZeG4oZWraMkAd8EnLF0qWsyFlK6v46nNDmBgzEkhiFztGbRm4RPpf=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeTnq_08BUXzowOwHcXlinjXGQU7v6znPaUJm3rtrt3LJQDff6PJ6jfB6STqAZZkCL6G8KJuo8bYzVY5Rs3byr9Jxy8V98VOftiltsHGawx80gNpRD2liqiaGMzaG_EW7-PlOcgZGjyvftIMW3VXyklbSepCplt7Oqb1SpNkhcCMIxJVNN62hHd53YyGYq-p0cwPCd3G82KBszVoMpGDdi5L4ZoFYpgXqQSCWcC=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32541,13 +32541,13 @@
           "onlinePublicationDate": "2018-07-10",
           "printPublicationDate": "2018-08",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeYIAXoE6eL6HbHzciy2Gh1RVW9JL_Nsz8s5P5x_KVkMER7QsAjD5sCAwPd2HxCxfAli51ZL9HP0rHc3iRzKBmuygecmwcd50FhnA9XKLWLGE0BW2kJENhgv202wsxzquiCsgjw0RE8nUxCqtLA7TXgnYiGE-eHbu33lGmu38Xegbb-R-CxEy2cJZ5hJ6yGmzU0FVvCRtxd0PwwRpTdiPtU4stSaPxgZNidYIDCTu8=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQemMrgEkQO8xjdv0mB5Q-BZID1icLzh-aLOGED1uMHlEW_NYHRxvjPGxA47vgcMtsE8Yaq-XcmVGfoeoj_wecgQJEyNxG7FTSEfDw4cUSrkZQoDagxOOqkQKPILQ_z85TzPMdUbWQXaOYXkhFhCwvjG3MJCq3vv7P_Wit8Gw3dt39IW74V-I1j0T-rX3OncqY5QPn6LjQsfaUZSvTg4b4FsXYGA-uSpffI3yIW7rIU=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32643,13 +32643,13 @@
           "onlinePublicationDate": "2018-07-02",
           "printPublicationDate": "2018-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfM1Wsocu4cfGxwdD8j5k5E-G09WpKuT84nyMee6U1gPNki2y8-swdkjSqmdp1Ox0MQFjjLBLwj5oPbzHUipV_O8VLUtXQl5tuXsX2X7YntX5dQ2RlDbTsmPcXeJlgagfFspNm3H4lNZt-446UaNr35REOjbTzhyxeU2C9z0PPsdQ4EF6um5IJaPKBmFPyby9Twa7Iqv8wqsLNRTSfTu0yPZo6QacpvakZhdHuG=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdgl2HYbEeVdv3PUZU1bbO4vDfBpTQSCgR2U7YNtDDh-_HzHG3_0rjcVkmceNJRWyaSr5i6F-qX1tYFLralo85KTPkR5go-TKmOoij5nt3D5pwT-TEbNZCHip-gic0MfOCh-9dn_lx9qyg0Q2rMRywRVPeKZsBBFzBy8pD8rDNqBkhcz1hBm_-6KBncy87ouI9vKKKeOnK-MdTAyjXSboYWysjSowb3alpdw925=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -32933,13 +32933,13 @@
           "onlinePublicationDate": "2018-05-29",
           "printPublicationDate": "2018-06",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcv08BQuBWI5GzCMCzOf0JIVvcwwrPMfe38iRWKYIUrNk3c2drm_F91eDTM1dDChv_VdC_Ez0Qm-L6Cs34qQkre7u-qtdkBRbMG5OUF3jay75LfnebNHQEN6MwliGEMn5-KbFth7or51cg7AyQHufoBkCYyvYVwoIJDLMUqa64sM-_9yD-l6Yme6HIHrkbFOPAVTiC1kx2jLph6O1DcnU7KI2B1TWZWXHVnA_ok=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeNTUsbtGGQTRe1z_OWsH-bTBzVyluJIUPIMW1jSC6QTc_TtE3Iq7oxGopRwGwsAm0s6DVyJ70PhvOjXMpWdBcmcz4ME_AFCIKiCtBOJgJl_rvJZFn9hHSp4HiDpzuVC2atzyUybXuNiYHgRp6mF4fDPWN_c4bE-gRDaQupdaFCJ1GVX7c24AJIXjt-_pVlLo3T5TTmpC9ivkFTXRewhluymInRrmj4ve8lGjcK=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -33222,13 +33222,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2017-11",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQc3dYSW0uRnz8U8kM9-ABOwsr2mlPE6Z9b09kzyRJe3ARduRBHxYnqdoF2nDFkOtCgwfjgC1ETNJpOt4jsTc510OOBNZvNjIYCLwm3pmi0JIz8KfvZHKk8V8waXKQX4_zCcT-mG___fVYiszS5xy2-AVPBs8_Wg3dfCSywTTGfDB9bGx_Lme2iC11V1CQNn8-NiS7p7Nb_jeto8NhmMgFxEjxH2vkQSNTAIarUK=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQd03h9g44l0PPyTPe0hRutdNY47TnVu2tkuZYDTDgiEcEEIcboGvOmD24PHtBSSZ-a3A7CPcbidq_aPUFkX0HRcJCIKN9DJF-UVUPTsUhKhgcTvyUJ0TcJPNp-SW3a5q1HVEC9NjM95WbdNkPTeI7Wt8LerW_akyEAMigC_N--wJjjSnJo3cgN8tldZNS2b4Xk3YLXpSG0Bn2a1t3ItcSgt7D5BBvS-RKn76SCG=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -33579,13 +33579,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2017-03",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdR6TTj9hbyKwubuTFozgSM9ZHsfMuuBEQK0Gn_Hy-Tlh17ljpj7p_K1Bh4Qpnu_X-ZJ7j5a2K4t88VAjaG9Jvzpr_bZQXcjNHltNdSOqWi9IIx6DuFFOG8nm_7ZXzY16wozMO4pWNvkYUJSHDQ22OowRlJiwVTjx5OvPU6AG2diLjJRMIapoFJ-LpJIUkVhlPeQy2YIJ_2lkJQygOS5t1rFkvR7vhL8yrKBAo5=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeASZ5SkuDW7T1hedX48qgF3zsF5s59SRUirY2qN4eXcwqaMXvxsN0-b8159m-dGLl_KC4xe_ntYigBTPdzwhPSPaazteCKJdHJXxBVobQzQWuTAtwsihPFdQerT8MAXd0Gfc4umzA1F5fv71OZ2n31O6AOUTxiDd2zPEalXAk-b72snooZywgfl4OnvsmkH0Pa-2_YTB_PdgdFxUfR8s6b7w1mhmD9DcKdq0CN=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -33677,13 +33677,13 @@
           "onlinePublicationDate": "2016-12-06",
           "printPublicationDate": "2016-12",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfVJSfNxB88bdfcwqj-tE3wypdWNfPyXLC7j3_rzJjhFBxxq6oJtRTvZReHqT8IwQGf6M8Jffe2vyUg6JZp8cg_rVvzbg9la0F_2gGaYOciUEQqMUja4tuf3ZX6JyXsf-YaNpRYAJBjlwidWcmLc48iYgl7BpNFl-xvxQdLy45DZUPJEYF9rZmKVIFKIpok-vPfsweS7-irGPJXXOnnWG4-8kjAoA6bEwtJRDYYA6I=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe8H06NtIKpNSRo9-grwHpNFknafo4bdEQGue9nZX_vVfu60N4cWIy6pg6ByLRYB1VbHbm5qtypE_cb67x9YGVkve9SNUJ8o5OlSMw98-Y0V_5PWwkmRaJoJu8qQXKKDiXn4LcIhpRWf7Bv9aah2X5vH7M2uAg0TAG9Hm_Unp-5WSphx7jZgJLuGMfLGnEy2s0KbcxKV-REVrCbcM8mZmFrTp28IvBs3NQGLU36E7E=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -34271,13 +34271,13 @@
           "onlinePublicationDate": "2015-03-19",
           "printPublicationDate": "2015-08",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeJjZsWdelJ1qRfbTnaXC3FzqPndvsjdw7ZXWoWoXPXUuqt2JHSe5HL6igEytmJHhv0v70KHEb6nwXQRsgvSuDaAa3_lQWcQYfmVgxPQwBzWbBFw7VebLzAZVZFPAa07aSmOe6gYD-h0GeqrxJ-A4a4gSHo4l3NCWwwNeY3vwvNa_JQNOYiIjage-IVhypnxmFglA34FPBHU_GVU8gycSbZmwaX7ps2St1reOdk7Go=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdVSLVeQkw019EdIPTm2wicFPhrr6jtMp5cDeu8mm8BwBSGZpEvRKy-D-RciMxKmVcbhuPV9E_KXy6xf0Q0i555LmsubzG4OyIk2rkItoZxl4AZwogG40XNhvl9_Z4mqP8G5J2w-O0dGNF940iqvLYC5U2YrsCFsr-Mt7jOu6F7WiYU4TDl6j_FJ6-YE5asjsbbFOXSabFVRDzmHWvUC_-E1jKoGdObj1u3YOzlQ-c=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -34328,13 +34328,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2015-03",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeyJAFq3f1umg3AB4lbntC2vdIvWWM7mv_6iFeyxnmOHe8W0UeSHyl3bM1ZLSrowH76nSBDk4tXVyv2_OtMSQKe7hbnSOoCrvspEMsVFNBzxDdvhq7TcWpDDcydNfIKT0sGV_ySzkrLbIFLN4IUe4WYDVy3JTxVKmPQN9cCQpZ65VOvjs0KWDqUA3CB9GsVs-dIowkVWXUb58ZMX0bkJhCQY1Acw0VLM6Y_PFG8=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQef3ozBAvOj0K5-bWC-H88aTA2FkveqW9y6042YY7iMDOCn9GmGmAOtZyFFLQDCa2BCyqMTa-x0_ZPpso5sz1aSPkKFCmC6muOIY866JJaXVmavUcFqvGRVrSwvbDI8_tx1PfWC04yUaW4zFYLifQc_oQi339lPRuSSuclgC96oFhAcFBNnOcXS4ySRqpR9ehsC8osu7NonWEzZkgiSPYtqQt80mOrjhiwzMS-5=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -34646,13 +34646,13 @@
           "onlinePublicationDate": "2014-10-17",
           "printPublicationDate": "2014-11",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeVdicKGWeNuXq1XlxNjon7DrDeKiiblJZCWmGbhpb78p3xXfmndz1sSCuGHCYBUrtJgRJjwWXvSfd4vmL6A0e_JbK7KAqWFh_coQSUQclmvxLF_jU_Sy-aaPlzYNBu1CklNWpMLW5YofYtf-7YSZUg46gdbLqfoqHtuFJj1lSs8PF-eEnTrSn2gMJ1bds0XwUVLDS85aajZhosPCXdKwtlLnRiRILBb1xEvAXmrFA=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfdRwxJq1S8nsD5IlHcmyYZSwN9qsWBxIWNDp3vGdybP6dQhtocJh0TI9cAAtDRMvjAroSPA5oiFHUogCIlntAarXNSpDysQenoX80n6I19oQ4X5DIVaSslpJjaiU-_xEL3mebiRsxpRsY0adFNomzEwpY_YPU4tKGMuR6fAQxCSfGhPKbd033JXIFmN3w7SP_bT-Ts2VpB1RuWYGu9yArbQYm0ldibeajB09NDzRs=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -35459,13 +35459,13 @@
           "onlinePublicationDate": "2011-07-22",
           "printPublicationDate": "2011-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcahOdajJ5_p-Peuzx46AtJ10SxVSRqOp9yKjyL9jbOGt-edWodJQ_Mcw4VkmGOYhO37shP_yRBqsKckaeZM2DmF9si50-AEVuOZzo4qGI_flQ7RgFspsNTxK4A0RnwslnJAUW465k7vLIiXPXiZ8pUGft0XYeejRlrtndRPRBORveiI9aNDMqaySjMHzWuTaAx0Ew_B6zaDSPqzymr0AJj-HOMK39c0TERDR8JOcI=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcHu15a7Swq7MHGPn6RNNs2TFyfteu6vUsZxj2TXzlah0PyVCqFddHVRkBmxjUwza0IM08ad6dKf-OsUi-00-XSkJKZXf3a47TAHqdw9zuSHyGpqLa-RTqu2gilfHkODtU5e-ttR7qX_T2-0E3qQanDkxTbNx-Bq8ySxB-rNLBHD2YGf8y_NQMjTtzVMkU_iMOOw5QNM_q-HlO8n8m2SEKGQDPiTul2uY8iJrV5oZY=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -35526,13 +35526,13 @@
           "onlinePublicationDate": "2011-06-30",
           "printPublicationDate": "2011-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQenOdbNiPjLnxmCLhKk2K2pG2uhxGIra6lxCYcCWSV0_cv0I-ogZiP_NNV5cwKTT0O01SYWR-u76DWk923kLerbZEq2P-Po9mf8lofm32HaH3zww_CQCmL66er9rLEAZnN9pkm66SvGVFSzkjP4y9q2DYEFQpLMef3S_8HqTTgkB3f-B_NuWDfXYtecczJZgXeDsxfLldnm3iSTna2ozhVD159Kmx6odMRThbWXFEU=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfqcBQo7YRtxJ8QA8b_Ihk5vQB-vUz9R32zwRo7tHDY2bp5vXMJRJTTRFYYX3Rcr5fx-NBJ3OzWvRd8AzIgRP2BgDF1-tNFGC5ZKPGg0tqfHEaMGUOmsafLlVFcQoGU7GVSQO_FPFDPnTfTJdSeV7UhBi2ujZlbKu4w__zka6wneZ3VPLIsgkm3zgrzGKAo9zmV-SfYXeSKSHc1l34E-AxmGbb_R0Y9phww4NBQR_8=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -36466,13 +36466,13 @@
           "onlinePublicationDate": "2008-08-06",
           "printPublicationDate": "2008-09",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdbF6LMLn0zZFAXejspn0RpGZ1HidpYUaxQExLN9GaPt-kTc3FADccA5Kwi9KMvs5FDIFgpay04AmK7nb-2Ow9muoLlW85EhVfcXvrGO4nTL73EI3m8NkQzGhx6jkuqlzbaYHeFXFYXU1WeFDQaq9PmrzEIhWC4H0l80UaPa3vgMEmGgD3C7eCIpdQzkIZdNRISEnOjIjAF54aii6fer6CK4aLyPwU0nbGI6XO8vnA=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeuXT6WIaOoLMGbtEIAAPNWxhZJ25BYcYMuufvwXtn0hIRr3ct4E5ZFBNhorLZEk9Ot-S0aph_d_ntjv1sxw-41VdfAEcfh4DNEK0sOhXGd7n8cB_Wk_Rn1cNU-jygv99Nwycq7c3jH3gpqlvW9Po9CEtB5WTMekmYogC_27huy211khAAY8QrsFQhnCaxrhSWqoCAHgtj6QZzrBEhcCyhLfiCuXUB8EZOX0c-QgRQ=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -36584,13 +36584,13 @@
           "onlinePublicationDate": "2007-08-09",
           "printPublicationDate": "2007-08",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeXVs1g0YjCSu5tgqsh_Ix6CFO6cQFprKQl_0YLv8PwgvqCzBWJVCiLriFnqPqw5L1Tro96-4w5PV8N5UQo6RDsxGa_inwWa0WOdCc7Q4eYVkrw3BIdiNECNcm2xTui8P6BpHOz2PjHeC5T15M7JQJ77xMqitQDs6mAzxPLhJ4GtF8lMfIcObxzvB3TTMa0kYFshT7RmSPYLnWPCvFKey6pVlQfEMBFRjSRzwfb_eQ=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQexWHkJvaJanr5tBDF4ckzAXNMnPoHbP6ihsu79YLF8BrrHG7YcGo1dIzP4Bd3YK0Lb_0q_ufusDiWNxurNQru6FaA1ZyaEVfNY9mE8meAII4nKhb2q3WXT5YEz_WZ4gSo_rVhdxyjTMLQ01HGqGElXW_oiS7Qh9RNrTKusY8DsDveuY-OcWe_LE8uQhjQD7K6sG2Rn1aIKWDzDCheKQE2XXUQHFJm_LXB4FfNXVKU=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -37172,13 +37172,13 @@
           "onlinePublicationDate": "",
           "printPublicationDate": "2000-06",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdcH42_SZXr7yrjvDKd8j_YypkNeWexk0zLW7S_MtnuLz-nAcECsOgv2tJ8PrmV5-JQvYm9xceaqAtlBaZapbnsKn6JP3epewhnhZ7o1Rge_MI9qgQd6uMeXRmWIzLyB61plgV2M02-AYh_n4OTxndTU7lRweZP7K15LAUY05H4WOXNJKWEEzd21k9krQ6rxdbO1pQBzAlO9vOEXqnQ00OaLiWuw4SYAXtppEB2mMc=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdWtnTaDplqxq9aF8ZHSXw5WBaQ9XYN2K5l94TfFPv53_GybIuRFeTrJkFOyLbEcxOzgJxc8tuoHNvNAG_8d0oX82YK56GPo2s-Xg5we5YK9yRkv6rNahKvBqa2CTam7ZO-_SllF4pWWs2FvJ87JayrNAcwGa0_f7z5_AUETIoH2qms_0V58YdWC0cVzegtkrCUGrFj5d1_ooAHOck1z4EBA19QgywcYqty6D4kaFw=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-07T11:46:33.328953+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -37195,14 +37195,14 @@
         "status": "ok",
         "doiCount": 100,
         "matched": 59,
-        "images": 51
+        "images": 50
       },
       "query": "AUTHORID:\"0000-0002-0364-9564\"",
       "orcid": "0000-0002-0364-9564",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 62
     },
     "haifeng-ye": {
@@ -47804,9 +47804,9 @@
       "query": "AUTHORID:\"0000-0002-5482-8116\"",
       "orcid": "0000-0002-5482-8116",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 30
     },
     "haiyan-liu": {
@@ -53639,9 +53639,9 @@
       "query": "AUTHORID:\"0000-0002-5926-820X\"",
       "orcid": "0000-0002-5926-820X",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 6
     },
     "jason-chin": {
@@ -58028,9 +58028,9 @@
       "query": "AUTHORID:\"0000-0003-1219-4757\"",
       "orcid": "0000-0003-1219-4757",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 17
     },
     "jay-keasling": {
@@ -115137,8 +115137,9 @@
       "complete": true,
       "updated": "2026-12-07T11:30:03.302181+00:00",
       "crossrefCount": 2,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
-      "imageCount": 69
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
+      "imageCount": 69,
+      "error": "The read operation timed out"
     },
     "jiangyun-wang": {
       "papers": [
@@ -118077,9 +118078,9 @@
       "query": "AUTHORID:\"0000-0002-5974-1562\"",
       "orcid": "0000-0002-5974-1562",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 7
     },
     "jie-wang": {
@@ -120005,7 +120006,7 @@
             "source": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en"
@@ -120112,7 +120113,7 @@
             "source": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en"
@@ -120277,7 +120278,7 @@
             "source": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en"
@@ -120529,7 +120530,7 @@
             "source": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en"
@@ -121586,15 +121587,17 @@
         "scholar": "jie-wang",
         "url": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
         "label": "南方科技大学 · 王杰课题组",
-        "status": "unavailable",
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "status": "ok",
+        "doiCount": 9,
+        "matched": 5,
+        "images": 4
       },
       "query": "AUTHORID:\"0000-0001-7602-5050\"",
       "orcid": "0000-0001-7602-5050",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 10
     },
     "junbiao-dai": {
@@ -137238,9 +137241,9 @@
       "query": "AUTHORID:\"0000-0002-5299-4700\"",
       "orcid": "0000-0002-5299-4700",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 30
     },
     "kathrin-lang": {
@@ -145707,9 +145710,9 @@
       "query": "AUTHORID:\"0000-0002-1318-6567\"",
       "orcid": "0000-0002-1318-6567",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 25
     },
     "nanxi-wang": {
@@ -148188,9 +148191,9 @@
       "query": "AUTHORID:\"0000-0003-2807-1487\"",
       "orcid": "0000-0003-2807-1487",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 5
     },
     "nediljko-budisa": {
@@ -160566,9 +160569,9 @@
       "query": "AUTHORID:\"0000-0001-8437-7304\"",
       "orcid": "0000-0001-8437-7304",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 33
     },
     "peilong-lu": {
@@ -166962,9 +166965,9 @@
       "query": "AUTHORID:\"0000-0001-5894-9268\"",
       "orcid": "0000-0001-5894-9268",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 14
     },
     "peng-chen": {
@@ -172142,7 +172145,7 @@
             "source": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en"
@@ -174220,7 +174223,7 @@
             "source": "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-06T10:24:17.907446+00:00"
+            "checkedAt": "2026-12-08T13:28:49.249519+00:00"
           },
           "labSources": [
             "https://faculty.sustech.edu.cn/?cat=4&go=2&iscss=1&snapid=1&tagid=wangjie&lang=en"
@@ -176546,9 +176549,9 @@
       "query": "AUTHORID:\"0000-0002-0402-7417\"",
       "orcid": "0000-0002-0402-7417",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 2,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 21
     },
     "ryan-mehl": {
@@ -180825,9 +180828,9 @@
       "query": "AUTHORID:\"0000-0003-2932-4941\"",
       "orcid": "0000-0003-2932-4941",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 10
     },
     "shixian-lin": {
@@ -188606,9 +188609,9 @@
       "query": "AUTHORID:\"0000-0001-9718-9986\"",
       "orcid": "0000-0001-9718-9986",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 15
     },
     "tao-liu": {
@@ -196403,8 +196406,9 @@
       "complete": true,
       "updated": "2026-12-07T11:30:03.302181+00:00",
       "crossrefCount": 2,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
-      "imageCount": 18
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
+      "imageCount": 18,
+      "error": "The read operation timed out"
     },
     "thomas-huber": {
       "papers": [
@@ -206307,9 +206311,9 @@
       "query": "AUTHORID:\"0000-0002-3680-8699\"",
       "orcid": "0000-0002-3680-8699",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 1,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 10
     },
     "william-degrado": {
@@ -217410,9 +217414,9 @@
       "query": "AUTHORID:\"0000-0003-4745-263X\"",
       "orcid": "0000-0003-4745-263X",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 22
     },
     "xiao-xie": {
@@ -217614,9 +217618,9 @@
       "query": "AUTHORID:\"0009-0006-6342-2771\"",
       "orcid": "0009-0006-6342-2771",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 0
     },
     "xiaozhou-luo": {
@@ -227214,17 +227218,15 @@
         "scholar": "xiaozhou-luo",
         "url": "https://luo-lab.com/publications/",
         "label": "Luo Laboratory · Publications",
-        "status": "ok",
-        "doiCount": 0,
-        "matched": 0,
-        "images": 0
+        "status": "unavailable",
+        "error": "HTTP Error 403: Forbidden"
       },
       "query": "AUTHORID:\"0000-0001-9808-6890\"",
       "orcid": "0000-0001-9808-6890",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 19
     },
     "yun-ge": {
@@ -230564,9 +230566,9 @@
       "query": "AUTHORID:\"0000-0001-6769-5458\"",
       "orcid": "0000-0001-6769-5458",
       "complete": true,
-      "updated": "2026-12-07T11:30:03.302181+00:00",
+      "updated": "2026-12-08T13:10:25.494653+00:00",
       "crossrefCount": 0,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
       "imageCount": 8
     },
     "yuzhou-wu": {
@@ -242911,12 +242913,13 @@
       "complete": true,
       "updated": "2026-12-07T11:30:03.302181+00:00",
       "crossrefCount": 5,
-      "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
-      "imageCount": 20
+      "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
+      "imageCount": 20,
+      "error": "The read operation timed out"
     }
   },
-  "crossrefUpdated": "2026-12-07T11:42:58.254164+00:00",
-  "enrichedAt": "2026-12-07T11:46:33.328953+00:00",
-  "publisherEnrichedAt": "2026-12-07T11:47:31.956588+00:00",
-  "automaticGraphicsAt": "2026-12-07T11:56:18.389557+00:00"
+  "crossrefUpdated": "2026-12-08T13:27:28.020959+00:00",
+  "enrichedAt": "2026-12-08T13:28:49.249519+00:00",
+  "publisherEnrichedAt": "2026-12-08T13:29:45.338486+00:00",
+  "automaticGraphicsAt": "2026-12-08T13:38:16.001778+00:00"
 }
