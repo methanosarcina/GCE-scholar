@@ -1638,8 +1638,8 @@
     },
     "10.1371/journal.pbio.1001920": {
       "status": "abstract_media_unavailable",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:38.405725+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:10.885315+00:00"
     },
     "10.3389/fmicb.2014.00382": {
       "status": "no_graphic_detected",
@@ -3948,13 +3948,13 @@
     },
     "10.1073/pnas.0809543105": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:38.405773+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:10.885356+00:00"
     },
     "10.1073/pnas.0809218105": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:38.405780+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:10.885370+00:00"
     },
     "10.1038/nchembio.121": {
       "status": "no_repository_media",
@@ -3963,8 +3963,8 @@
     },
     "10.1073/pnas.0802804105": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:38.646908+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:10.885381+00:00"
     },
     "10.1016/j.cell.2008.07.019": {
       "status": "no_repository_media",
@@ -3978,58 +3978,58 @@
     },
     "10.1016/j.pep.2008.06.008": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:38.965717+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:10.885393+00:00"
     },
     "10.1016/j.chembiol.2008.05.006": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:39.275045+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:11.073962+00:00"
     },
     "10.1016/j.cbpa.2008.02.006": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:39.538741+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:11.367588+00:00"
     },
     "10.1074/jbc.m708917200": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:39.880463+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:11.649513+00:00"
     },
     "10.1128/aem.02750-07": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:40.233161+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:11.970337+00:00"
     },
     "10.1016/j.bmc.2008.01.015": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:40.435578+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:12.258469+00:00"
     },
     "10.1128/aem.01197-07": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:40.756369+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:12.552234+00:00"
     },
     "10.1128/aem.00861-07": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:41.047693+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:12.878978+00:00"
     },
     "10.1128/aem.00791-07": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:41.359640+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:13.159737+00:00"
     },
     "10.1073/pnas.0700974104": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:41.669934+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:13.450279+00:00"
     },
     "10.1128/jb.00368-07": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:41.993171+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:13.736512+00:00"
     },
     "10.1016/j.ymben.2007.05.005": {
       "status": "no_repository_media",
@@ -4038,153 +4038,153 @@
     },
     "10.1128/aem.02986-06": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:42.246090+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:14.082274+00:00"
     },
     "10.1021/ja067606t": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:42.547298+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:14.345619+00:00"
     },
     "10.1128/jb.00926-06": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:42.869339+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:14.648290+00:00"
     },
     "10.1128/jb.00948-06": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:43.167841+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:14.947794+00:00"
     },
     "10.1128/aem.01532-06": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:43.601178+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:15.256576+00:00"
     },
     "10.1128/aem.00907-06": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:43.753155+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:15.585619+00:00"
     },
     "10.1128/aem.03006-05": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:44.064422+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:15.841752+00:00"
     },
     "10.1021/ja061413o": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:44.375608+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:16.131055+00:00"
     },
     "10.1128/jb.01921-05": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:44.667281+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:16.462466+00:00"
     },
     "10.1128/aem.71.11.6856-6862.2005": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:44.956155+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:16.760648+00:00"
     },
     "10.1128/jb.187.8.2793-2800.2005": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:45.288233+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:17.079787+00:00"
     },
     "10.1128/aem.70.12.7404-7412.2004": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:45.559466+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:17.380101+00:00"
     },
     "10.1021/ol0482893": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:45.843234+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:17.691688+00:00"
     },
     "10.1093/nar/gkh357": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:46.138553+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:17.956032+00:00"
     },
     "10.1016/s0006-3495(03)75090-5": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:46.476719+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:18.245231+00:00"
     },
     "10.1101/gr.954803": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:46.782352+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:18.546684+00:00"
     },
     "10.1101/gr.949803": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:47.037938+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:18.857297+00:00"
     },
     "10.1073/pnas.1036705100": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:47.373447+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:19.168930+00:00"
     },
     "10.1128/aem.69.1.504-508.2003": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:47.654561+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:19.436683+00:00"
     },
     "10.1128/aem.68.10.4971-4978.2002": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:47.970211+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:19.751201+00:00"
     },
     "10.1128/aem.68.8.4095-4101.2002": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:48.249305+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:20.066480+00:00"
     },
     "10.1128/aem.68.8.3848-3854.2002": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:48.552598+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:20.352024+00:00"
     },
     "10.1023/a:1015043324584": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:48.862788+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:20.650311+00:00"
     },
     "10.1110/ps.51601": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:49.173456+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:20.959419+00:00"
     },
     "10.1128/aem.66.12.5399-5405.2000": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:49.447677+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:21.249334+00:00"
     },
     "10.1128/jb.182.24.7029-7034.2000": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:49.776334+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:21.535686+00:00"
     },
     "10.1128/aem.66.10.4497-4502.2000": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:50.072559+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:21.864297+00:00"
     },
     "10.1128/aem.66.9.3939-3944.2000": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:50.355288+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:22.216147+00:00"
     },
     "10.1128/aem.66.1.413-418.2000": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:50.667413+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:22.493379+00:00"
     },
     "10.1073/pnas.95.2.455": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:50.968989+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:22.743535+00:00"
     },
     "10.1021/acschembio.6c00682": {
       "status": "no_repository_media",
@@ -4268,8 +4268,8 @@
     },
     "10.1128/aem.01981-20": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:51.253417+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:23.038458+00:00"
     },
     "10.1002/cbic.201800817": {
       "status": "no_repository_media",
@@ -4298,8 +4298,8 @@
     },
     "10.1016/j.molonc.2015.03.003": {
       "status": "no_repository_version",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:51.612808+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:33:23.343316+00:00"
     },
     "10.1038/s41467-025-57589-w": {
       "status": "no_graphic_detected",
@@ -4409,7 +4409,7 @@
       "code": "acbcct",
       "journal": "ACS chemical biology",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/acbcct/asap.xml",
         "https://pubs.acs.org/rss/acbcct/currentIssue.xml"
@@ -4420,7 +4420,7 @@
       "code": "orlef7",
       "journal": "Organic letters",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/orlef7/asap.xml",
         "https://pubs.acs.org/rss/orlef7/currentIssue.xml"
@@ -4431,7 +4431,7 @@
       "code": "jacsat",
       "journal": "Journal of the American Chemical Society",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jacsat/asap.xml",
         "https://pubs.acs.org/rss/jacsat/currentIssue.xml"
@@ -4442,7 +4442,7 @@
       "code": "chreay",
       "journal": "Chemical reviews",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/chreay/asap.xml",
         "https://pubs.acs.org/rss/chreay/currentIssue.xml"
@@ -4453,7 +4453,7 @@
       "code": "asbcd6",
       "journal": "ACS synthetic biology",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/asbcd6/asap.xml",
         "https://pubs.acs.org/rss/asbcd6/currentIssue.xml"
@@ -4464,7 +4464,7 @@
       "code": "acscii",
       "journal": "ACS central science",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/acscii/asap.xml",
         "https://pubs.acs.org/rss/acscii/currentIssue.xml"
@@ -4475,7 +4475,7 @@
       "code": "bcches",
       "journal": "Bioconjugate chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/bcches/asap.xml",
         "https://pubs.acs.org/rss/bcches/currentIssue.xml"
@@ -4486,7 +4486,7 @@
       "code": "bichaw",
       "journal": "Biochemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/bichaw/asap.xml",
         "https://pubs.acs.org/rss/bichaw/currentIssue.xml"
@@ -4497,7 +4497,7 @@
       "code": "achre4",
       "journal": "Accounts of chemical research",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/achre4/asap.xml",
         "https://pubs.acs.org/rss/achre4/currentIssue.xml"
@@ -4508,7 +4508,7 @@
       "code": "amclct",
       "journal": "ACS medicinal chemistry letters",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/amclct/asap.xml",
         "https://pubs.acs.org/rss/amclct/currentIssue.xml"
@@ -4519,7 +4519,7 @@
       "code": "jaaucr",
       "journal": "JACS Au",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jaaucr/asap.xml",
         "https://pubs.acs.org/rss/jaaucr/currentIssue.xml"
@@ -4530,7 +4530,7 @@
       "code": "accacs",
       "journal": "ACS catalysis",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/accacs/asap.xml",
         "https://pubs.acs.org/rss/accacs/currentIssue.xml"
@@ -4541,7 +4541,7 @@
       "code": "inocaj",
       "journal": "Inorganic chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/inocaj/asap.xml",
         "https://pubs.acs.org/rss/inocaj/currentIssue.xml"
@@ -4552,7 +4552,7 @@
       "code": "jpclcd",
       "journal": "The journal of physical chemistry letters",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jpclcd/asap.xml",
         "https://pubs.acs.org/rss/jpclcd/currentIssue.xml"
@@ -4563,7 +4563,7 @@
       "code": "jctcce",
       "journal": "Journal of chemical theory and computation",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jctcce/asap.xml",
         "https://pubs.acs.org/rss/jctcce/currentIssue.xml"
@@ -4574,7 +4574,7 @@
       "code": "jcisd8",
       "journal": "Journal of chemical information and modeling",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jcisd8/asap.xml",
         "https://pubs.acs.org/rss/jcisd8/currentIssue.xml"
@@ -4585,7 +4585,7 @@
       "code": "jpcbfk",
       "journal": "The journal of physical chemistry. B",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jpcbfk/asap.xml",
         "https://pubs.acs.org/rss/jpcbfk/currentIssue.xml"
@@ -4596,7 +4596,7 @@
       "code": "jpcafh",
       "journal": "The journal of physical chemistry. A",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jpcafh/asap.xml",
         "https://pubs.acs.org/rss/jpcafh/currentIssue.xml"
@@ -4607,7 +4607,7 @@
       "code": "jprobs",
       "journal": "Journal of proteome research",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jprobs/asap.xml",
         "https://pubs.acs.org/rss/jprobs/currentIssue.xml"
@@ -4618,7 +4618,7 @@
       "code": "acsodf",
       "journal": "ACS omega",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/acsodf/asap.xml",
         "https://pubs.acs.org/rss/acsodf/currentIssue.xml"
@@ -4629,7 +4629,7 @@
       "code": "jafcau",
       "journal": "Journal of agricultural and food chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jafcau/asap.xml",
         "https://pubs.acs.org/rss/jafcau/currentIssue.xml"
@@ -4640,7 +4640,7 @@
       "code": "ancham",
       "journal": "Analytical chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/ancham/asap.xml",
         "https://pubs.acs.org/rss/ancham/currentIssue.xml"
@@ -4651,7 +4651,7 @@
       "code": "bomaf6",
       "journal": "Biomacromolecules",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/bomaf6/asap.xml",
         "https://pubs.acs.org/rss/bomaf6/currentIssue.xml"
@@ -4662,7 +4662,7 @@
       "code": "esthag",
       "journal": "Environmental science & technology",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/esthag/asap.xml",
         "https://pubs.acs.org/rss/esthag/currentIssue.xml"
@@ -4671,15 +4671,15 @@
     "biotechnologyprogress": {
       "status": "no_current_journal_path",
       "metadataSource": "https://api.crossref.org/works/10.1021%2Fbp070012p",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:16.243285+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:32:46.671661+00:00"
     },
     "nanoletters": {
       "status": "ok",
       "code": "nalefd",
       "journal": "Nano letters",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/nalefd/asap.xml",
         "https://pubs.acs.org/rss/nalefd/currentIssue.xml"
@@ -4690,7 +4690,7 @@
       "code": "ascefj",
       "journal": "ACS sensors",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/ascefj/asap.xml",
         "https://pubs.acs.org/rss/ascefj/currentIssue.xml"
@@ -4701,7 +4701,7 @@
       "code": "aamick",
       "journal": "ACS applied materials & interfaces",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/aamick/asap.xml",
         "https://pubs.acs.org/rss/aamick/currentIssue.xml"
@@ -4712,7 +4712,7 @@
       "code": "jmcmar",
       "journal": "Journal of medicinal chemistry",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jmcmar/asap.xml",
         "https://pubs.acs.org/rss/jmcmar/currentIssue.xml"
@@ -4721,15 +4721,15 @@
     "acscombinatorialscience": {
       "status": "no_current_journal_path",
       "metadataSource": "https://api.crossref.org/works/10.1021%2Fco200101w",
-      "checkedAt": "2026-12-08T13:38:16.001778+00:00",
-      "retryAfter": "2026-12-11T13:38:17.403046+00:00"
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:32:49.134622+00:00"
     },
     "acsinfectiousdiseases": {
       "status": "ok",
       "code": "aidcbc",
       "journal": "ACS infectious diseases",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/aidcbc/asap.xml",
         "https://pubs.acs.org/rss/aidcbc/currentIssue.xml"
@@ -4740,7 +4740,7 @@
       "code": "ancac3",
       "journal": "ACS nano",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/ancac3/asap.xml",
         "https://pubs.acs.org/rss/ancac3/currentIssue.xml"
@@ -4751,7 +4751,7 @@
       "code": "jnprdf",
       "journal": "Journal of natural products",
       "registrySource": "https://pubs.acs.org/pages/rss",
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "feeds": [
         "https://pubs.acs.org/rss/jnprdf/asap.xml",
         "https://pubs.acs.org/rss/jnprdf/currentIssue.xml"
@@ -4781,337 +4781,361 @@
       "metadataSource": "https://api.crossref.org/works/10.1021%2Facs.oprd.5c00488",
       "checkedAt": "2026-12-10T17:16:44.528888+00:00",
       "retryAfter": "2026-12-13T17:16:45.811762+00:00"
+    },
+    "acssustainablechemistryengineering": {
+      "status": "ok",
+      "code": "ascecg",
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "metadataSource": "https://api.crossref.org/works/10.1021%2Facssuschemeng.6c10229",
+      "primaryURL": "https://pubs.acs.org/ascecg/article/doi/10.1021/acssuschemeng.6c10229/5492351/Peroxidase-Catalyzed-Access-to-3-Carbonylindoles",
+      "feeds": [
+        "https://pubs.acs.org/rss/ascecg/asap.xml",
+        "https://pubs.acs.org/rss/ascecg/currentIssue.xml"
+      ],
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "retryAfter": "2026-12-14T18:32:47.903310+00:00"
     }
   },
   "feeds": {
     "https://pubs.acs.org/rss/acbcct/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 5
+      "entries": 2
     },
     "https://pubs.acs.org/rss/acbcct/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 34
     },
     "https://pubs.acs.org/rss/acsodf/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 33
+      "entries": 23
     },
     "https://pubs.acs.org/rss/acsodf/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 75
     },
     "https://pubs.acs.org/rss/inocaj/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 27
+      "entries": 4
     },
     "https://pubs.acs.org/rss/inocaj/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 60
     },
     "https://pubs.acs.org/rss/jctcce/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 6
+      "entries": 8
     },
     "https://pubs.acs.org/rss/jctcce/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 44
     },
     "https://pubs.acs.org/rss/jprobs/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/jprobs/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 35
     },
     "https://pubs.acs.org/rss/aamick/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 25
     },
     "https://pubs.acs.org/rss/aamick/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 150
     },
     "https://pubs.acs.org/rss/accacs/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 12
+      "entries": 13
     },
     "https://pubs.acs.org/rss/accacs/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 62
     },
     "https://pubs.acs.org/rss/achre4/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 3
+      "entries": 2
     },
     "https://pubs.acs.org/rss/achre4/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 11
     },
     "https://pubs.acs.org/rss/acscii/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/acscii/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 29
     },
     "https://pubs.acs.org/rss/aidcbc/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 3
     },
     "https://pubs.acs.org/rss/aidcbc/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 23
     },
     "https://pubs.acs.org/rss/amclct/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/amclct/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 35
+      "entries": 13
     },
     "https://pubs.acs.org/rss/ancac3/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 10
+      "entries": 9
     },
     "https://pubs.acs.org/rss/ancac3/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 58
     },
     "https://pubs.acs.org/rss/ancham/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 12
+      "entries": 17
     },
     "https://pubs.acs.org/rss/ancham/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 54
     },
     "https://pubs.acs.org/rss/asbcd6/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/asbcd6/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 39
     },
     "https://pubs.acs.org/rss/ascefj/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 3
+      "entries": 6
     },
     "https://pubs.acs.org/rss/ascefj/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 136
     },
     "https://pubs.acs.org/rss/bcches/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/bcches/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 20
     },
     "https://pubs.acs.org/rss/bichaw/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/bichaw/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 8
     },
     "https://pubs.acs.org/rss/bomaf6/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 6
+      "entries": 2
     },
     "https://pubs.acs.org/rss/bomaf6/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 61
     },
     "https://pubs.acs.org/rss/chreay/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 2
+      "entries": 5
     },
     "https://pubs.acs.org/rss/chreay/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 13
     },
     "https://pubs.acs.org/rss/esthag/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 12
+      "entries": 11
     },
     "https://pubs.acs.org/rss/esthag/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 95
     },
     "https://pubs.acs.org/rss/jaaucr/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 2
+      "entries": 3
     },
     "https://pubs.acs.org/rss/jaaucr/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 38
     },
     "https://pubs.acs.org/rss/jacsat/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 17
+      "entries": 21
     },
     "https://pubs.acs.org/rss/jacsat/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 109
     },
     "https://pubs.acs.org/rss/jafcau/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 8
+      "entries": 20
     },
     "https://pubs.acs.org/rss/jafcau/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 76
     },
     "https://pubs.acs.org/rss/jcisd8/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 10
+      "entries": 7
     },
     "https://pubs.acs.org/rss/jcisd8/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 45
     },
     "https://pubs.acs.org/rss/jmcmar/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 5
+    },
+    "https://pubs.acs.org/rss/jmcmar/currentIssue.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 50
+    },
+    "https://pubs.acs.org/rss/jnprdf/asap.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 3
     },
-    "https://pubs.acs.org/rss/jmcmar/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
-      "status": "ok",
-      "entries": 68
-    },
-    "https://pubs.acs.org/rss/jnprdf/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
-      "status": "ok",
-      "entries": 2
-    },
     "https://pubs.acs.org/rss/jnprdf/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 33
     },
     "https://pubs.acs.org/rss/jpcafh/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 6
     },
     "https://pubs.acs.org/rss/jpcafh/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 16
+      "entries": 13
     },
     "https://pubs.acs.org/rss/jpcbfk/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 6
+    },
+    "https://pubs.acs.org/rss/jpcbfk/currentIssue.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 27
+    },
+    "https://pubs.acs.org/rss/jpclcd/asap.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 9
+    },
+    "https://pubs.acs.org/rss/jpclcd/currentIssue.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 22
+    },
+    "https://pubs.acs.org/rss/nalefd/asap.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 3
     },
-    "https://pubs.acs.org/rss/jpcbfk/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
-      "status": "ok",
-      "entries": 16
-    },
-    "https://pubs.acs.org/rss/jpclcd/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
-      "status": "ok",
-      "entries": 15
-    },
-    "https://pubs.acs.org/rss/jpclcd/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
-      "status": "ok",
-      "entries": 24
-    },
-    "https://pubs.acs.org/rss/nalefd/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
-      "status": "ok",
-      "entries": 5
-    },
     "https://pubs.acs.org/rss/nalefd/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 50
     },
     "https://pubs.acs.org/rss/orlef7/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
-      "entries": 8
+      "entries": 9
     },
     "https://pubs.acs.org/rss/orlef7/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 0
     },
     "https://pubs.acs.org/rss/cbihbp/asap.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 2
     },
     "https://pubs.acs.org/rss/cbihbp/currentIssue.xml": {
-      "checkedAt": "2026-12-10T17:16:44.528888+00:00",
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
       "status": "ok",
       "entries": 17
+    },
+    "https://pubs.acs.org/rss/ascecg/asap.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 6
+    },
+    "https://pubs.acs.org/rss/ascecg/currentIssue.xml": {
+      "checkedAt": "2026-12-11T18:32:46.418466+00:00",
+      "status": "ok",
+      "entries": 27
     }
   },
   "summary": {
-    "updated": "2026-12-10T17:16:44.528888+00:00",
+    "updated": "2026-12-11T18:32:46.418466+00:00",
     "cachedFigures": 47,
     "run": {
-      "feedsRead": 64,
+      "feedsRead": 66,
       "rssMatches": 0,
-      "no_repository_version": 57
+      "abstract_media_unavailable": 1,
+      "no_repository_version": 46
     },
     "addedImages": 1,
     "upgradedToAbstract": 0,
