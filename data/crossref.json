@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-12-20T08:07:39.733967+00:00",
+  "updated": "2026-12-21T08:53:01.304409+00:00",
   "scholars": {
     "abhishek-chatterjee": {
       "orcid": "0000-0002-6231-5302",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -186,13 +186,13 @@
           "onlinePublicationDate": "2025-11-14",
           "printPublicationDate": "2025-11-26",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeCRiGRp_pcsTUoOQVXKEvzWI41hXeCPsbqA-64qk2rkFwk46SrO9EB2FGvegp74cPaoTwLFjwm6coCzg5XZILOx4BQ3ISC9jeCwzyFvDENCix8Ly4v3_Fj4SlSvukvh0gUlWmTHsGocgJ6hUfJ1XS2zRjJcTyfiZXRpaTPPVj2yc3hPUyhhB8M8bUKk3Soo8cfRjH143hY_bwquewK16DWk-_miInPLorMBtyF=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQetgTzF6r3CI2dVsJoIuzt2QedKfWW2xmifr1NGdzv2qt6dSbWSL6OX0WAw_bR2qbFwxrBJ1L-fm4wdVmHOW8wkj4TqzOZLldp0hD04eeIh9LmUyN6CWrKdZ3SGrng6uRyLVSqKxwIb3-Ra0qDe10k0Lt1Tnc9jLqOnwDx4MBhp713LE70D5m8oBRbTK5C8L9rI1k6gkrduZtwVYF73R2QoxYGWc-IVhkXU6YuY=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-19T08:19:00.431337+00:00"
+            "checkedAt": "2026-12-20T08:08:51.886784+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -465,13 +465,13 @@
           "onlinePublicationDate": "2026-02-27",
           "printPublicationDate": "2026-03-11",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeLWOPOs9xHpUKnwLKu8Dgo6Q_JhbFz3_K4tubMVQny7awSiHDoTVEjoNJNcmr11w_fRTduEDRs3mod0rSEb9a5kP-macqu4l_cx6xL2kePymhj4eco708T4z1FUT8bgh1jgxvHbdJw5crnP_5eWuzoDCSGp2w13hJmx-XPwYIcGz4iyV3nw3VrmzF8X3Dt-eLlf9QMo0x_7JpOQmMw23DM9YO21Y4GyQ7AvNFYsJM=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcjcjVMFHp4bQLlOVKlRTlrkhki1jT2EfcQRMWPRAurOZfD7M_MOTO1YDb6QmQrkjdwlrd80A-cMomatjDcSN4kG6xZ5B3ExBPXJH6X_RBQjlV3ZJule1wMwvpvBCFUD7GEA_zRxzNk5fH9QQwSrNvFPL1nI-_ulUzdYKl8mD-YNz_P58YwV-IXjdWnhb3pcCevh-0LMUwkFB7pMqLvEXkrMzcBGDOvCxJ7BH6q-Ys=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-19T08:19:00.431337+00:00"
+            "checkedAt": "2026-12-20T08:08:51.886784+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -549,13 +549,13 @@
           "onlinePublicationDate": "2026-04-14",
           "printPublicationDate": "2026-04-24",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQcaDw7s8aniFfNIbk1mo6oa2Nv1AZGZzHEEP66yfd7ru8dn-KGQf0TuIo14SX6UOTv9JaXopPHAq92-WpZP0LtXWoRFHB08s-cFUMCHtQvoCBjq7m6TAQLxYZfS_OSrugaRvBtuQg2Miw4lTvAEnClCiMqDUujbT4UC7sTiEZyDuFWvCHO7hCmqk9DRMkMJjTjmA8O0Ukq2JRQ6Yx1jrpQNhLtN1u894AMesAYnMo8=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQc-zaU4SGkPrgS0xjOZ6A5X5IplXx3X0JflplDLkwMKsuomar8XzQn0u9NZV9Cba3susxuLI48NHLjjz4zF5EH2EVdsbeq0pwAJKfmP22mw-q0D5hTKqbCOpE7PgaQZCkSTmY0H0Pnl0LYCv9OyJTONQUOwnfZ9ngFFXJZ1AovC1ZF2PtU0tml7GcqeyKaJDcOvnEKWmNPPBD6t-HTkvccjZENp09pyhrbwvFMXago=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-19T08:19:00.431337+00:00"
+            "checkedAt": "2026-12-20T08:08:51.886784+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -739,13 +739,13 @@
             "checkedAt": "2026-10-27T14:31:34.388959+00:00"
           },
           "fallbackFigure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdm2Pgza5PjSC-nKrTeBk8_W60S-VD7pCdVgdPDkE1iuT35qHyktXDQWWSOsfuygveOrq7Pkc3tpZ9IQAfpFbSJUf8iIt4twYeoq2SVHZUBdKLo2s3LmQ0qlsoS6CNnK1sO3ZvO_4Hp_2SaRN6RQQHlQjOKjDN37KwEHmXW551FeFVoqe_JpKPaAN4LDPf6lzIza45HmBRFXycQ2ikOBh9ozfo4J-pQZgh2Yy_RQSA=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQfbAraTsWoBm5utPo36ivSiBg94rDI49SAkGTZ0MfQrF8L_yxkFxYH47DQEmgzqTOgM22t1_029SDgOJnkIxruHAkH5rZnfU3PYWb8tcKWH_6yJn8Z3OSAqL-KwynogDRauLkPrWp1hNHn4qEQOqyxXui-ZR0LeOtrppPfGjJJP1TWzZRa5hBpRojWBId7fM8TQPnWt7j6xl9o8D6eCb1wKOwIJX_IH9I3GQdILkdU=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-19T08:19:00.431337+00:00"
+            "checkedAt": "2026-12-20T08:08:51.886784+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -803,13 +803,13 @@
           "onlinePublicationDate": "2026-09-24",
           "printPublicationDate": "2026-12-07",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeJ6Lximy47lvr-KhA7dtfvvZ85s6cQEUlpyoDDDCm__nZdRhwzEKzMFBRy-ql07l5yxLpYkDkx0aneJ4kOMOOTS6eQnX7dyH3MTtZ_VEDrcuanzSJoN9f3yLKz_NkhYYUbERuKCiiQpmfg42i9pxlI15orAFNnlQsspH9V8SuyyPg6sW7jJmwPymK3-GujENt3lLNXKb6AoT4PPE8IbbABmtt_N3-LK0ZlW1uWI7A=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQeO5u4hGOaHukdQ3RPiww0fvLS6NkISyHTdWMdX6-dBVUqvvuRSVN-ah-qsxACSkgjH3SQWOp_O70lThVznKXRTzSz8UcA6o58LBjsNmm5vts4L7fUbF1EL91eoiBMuk-EPCL2C9HGm5Af4ndhvGtJrhMqXfgpQRgH7gsiQZDrIbPMZHxQaO-UZh7s5Xh4eB7iUGahw1oy-i2ZBBHs1FE92MRx5fQpfG6GsHm64ewU=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/a/bc.edu/thechatterjeelab/papers",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-19T08:19:00.431337+00:00"
+            "checkedAt": "2026-12-20T08:08:51.886784+00:00"
           },
           "labSources": [
             "https://sites.google.com/a/bc.edu/thechatterjeelab/papers"
@@ -871,9 +871,9 @@
     },
     "ahmed-badran": {
       "orcid": "0000-0002-8105-1883",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -986,9 +986,9 @@
     },
     "bryan-dickinson": {
       "orcid": "0000-0002-9616-1911",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -1883,9 +1883,9 @@
     },
     "chang-liu": {
       "orcid": "0000-0002-3290-2880",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -2293,9 +2293,9 @@
     },
     "gerard-roelfes": {
       "orcid": "0000-0002-0364-9564",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -2467,13 +2467,13 @@
           "onlinePublicationDate": "2026-09-10",
           "printPublicationDate": "2026-09-23",
           "figure": {
-            "url": "https://sites.google.com/sitesv-images-rt/APXyLQdD6soCmXJ1ZVo_79oPYBgJxf5ElXaMYwolVbsY1RZ_ujmc0qeQh3qh0yP92WmwOLE94QIBU8nIvoTrK6N0p0TvEYPcwJJWfkpj7giBYfW9-S81qhprFz881o7tpwPg5pQyXKPuCXaS7YNfB69NuD98fpeWCyhe_pTt9w8FX2pxXve6J0Nn2DFl6M2WsR31PVK7FCsHnCZLlH7z_nEhFA4TIsvyg4oneW5Jaizq=w1280",
+            "url": "https://sites.google.com/sitesv-images-rt/APXyLQe6bIjo6oFD0dhZQpahZsNmj4TyE-lbKe_fH2Ct7SvEG3b5JMpNEMW7PpquSYM4MQGk7KQSw-0MTVt_WPPjpQay0Ma2Ln5dC4NGBuW8jABz3pPUFno7Zf52diWo8U7BrEBG3XDt4j4N-d9TC-WhuctG-X0Z79TwBrR7dTDiFevgIjkyNIUziV9m2mg2-UB3vpPJ1t3SY-cw51o1wDaLaR1EW7xSkXdvOe0o5JqW=w1280",
             "kind": "课题组配图",
             "caption": "课题组发表清单中与该 DOI 对应的配图。",
             "source": "https://sites.google.com/rug.nl/roelfesgroup/publications",
             "provider": "lab",
             "match": "exact-doi",
-            "checkedAt": "2026-12-19T08:19:00.431337+00:00"
+            "checkedAt": "2026-12-20T08:08:51.886784+00:00"
           },
           "labSources": [
             "https://sites.google.com/rug.nl/roelfesgroup/publications"
@@ -2483,9 +2483,9 @@
     },
     "haifeng-ye": {
       "orcid": "0000-0002-5482-8116",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -3060,9 +3060,9 @@
     },
     "haiyan-liu": {
       "orcid": "0000-0002-5926-820X",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -3449,9 +3449,9 @@
     },
     "jason-chin": {
       "orcid": "0000-0003-1219-4757",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -3614,9 +3614,9 @@
     },
     "jay-keasling": {
       "orcid": "0000-0003-4170-6088",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -6829,17 +6829,17 @@
     },
     "jiangyun-wang": {
       "orcid": "0000-0002-5974-1562",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": []
     },
     "jie-wang": {
       "orcid": "0000-0001-7602-5050",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -7581,9 +7581,9 @@
     },
     "junbiao-dai": {
       "orcid": "0000-0002-5299-4700",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -7853,9 +7853,9 @@
     },
     "kathrin-lang": {
       "orcid": "0000-0002-1318-6567",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -8388,9 +8388,9 @@
     },
     "nanxi-wang": {
       "orcid": "0000-0003-2807-1487",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -8622,11 +8622,11 @@
           "metadataURL": "https://api.crossref.org/works/10.1021/acssuschemeng.6c10229",
           "source": "Crossref",
           "type": "journal-article",
-          "publicationDate": "2026-12-11",
+          "publicationDate": "2026-12-10",
           "datePrecision": "day",
           "dateSource": "online",
-          "onlinePublicationDate": "2026-12-11",
-          "printPublicationDate": "",
+          "onlinePublicationDate": "2026-12-10",
+          "printPublicationDate": "2026-12-21",
           "figure": {
             "url": "assets/publisher/abcbbb7a542a547b0f036fa12b15c1f4.png",
             "kind": "期刊目录图",
@@ -8647,9 +8647,9 @@
     },
     "nediljko-budisa": {
       "orcid": "0000-0001-8437-7304",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -8900,9 +8900,9 @@
     },
     "peilong-lu": {
       "orcid": "0000-0001-5894-9268",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -9303,9 +9303,9 @@
     },
     "peng-chen": {
       "orcid": "0000-0002-0402-7417",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -10449,9 +10449,9 @@
     },
     "ryan-mehl": {
       "orcid": "0000-0003-2932-4941",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -10660,9 +10660,9 @@
     },
     "shixian-lin": {
       "orcid": "0000-0001-9718-9986",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -11381,9 +11381,9 @@
     },
     "tao-liu": {
       "orcid": "0000-0001-5347-5892",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -12326,9 +12326,9 @@
     },
     "thomas-huber": {
       "orcid": "0000-0002-3680-8699",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -12881,9 +12881,9 @@
     },
     "william-degrado": {
       "orcid": "0000-0003-4745-263X",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -13718,17 +13718,17 @@
     },
     "xiao-xie": {
       "orcid": "0009-0006-6342-2771",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": []
     },
     "xiaozhou-luo": {
       "orcid": "0000-0001-9808-6890",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -14128,9 +14128,9 @@
     },
     "yun-ge": {
       "orcid": "0000-0001-6769-5458",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
@@ -14387,9 +14387,9 @@
     },
     "yuzhou-wu": {
       "orcid": "0000-0003-3229-4982",
-      "lastAttempt": "2026-12-20T08:07:39.733967+00:00",
-      "fromDate": "2025-12-20",
-      "lastSuccess": "2026-12-20T08:07:39.733967+00:00",
+      "lastAttempt": "2026-12-21T08:53:01.304409+00:00",
+      "fromDate": "2025-12-21",
+      "lastSuccess": "2026-12-21T08:53:01.304409+00:00",
       "status": "ok",
       "papers": [
         {
